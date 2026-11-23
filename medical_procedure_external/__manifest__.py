@@ -26,7 +26,7 @@
         "views/medical_procedure_external_request.xml",
         "views/medical_procedure_external_request_template.xml",
         "views/medical_encounter.xml",
-        "views/medical_patient.xml",
+        "reports/medical_report.xml",
         "reports/medical_procedure_external_request_base.xml",
         "reports/medical_procedure_external_request_template.xml",
         "reports/medical_procedure_external_request_report.xml",
