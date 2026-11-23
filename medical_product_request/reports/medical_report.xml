@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Copyright 2026 CreuBlanca
+     License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl). -->
+<odoo>
+    <record id="medical_report_view_search" model="ir.ui.view">
+        <field
+            name="name"
+        >medical.report.view.search (in medical_product_request)</field>
+        <field name="model">medical.report</field>
+        <field name="inherit_id" ref="medical_base.medical_report_view_search" />
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <filter
+                    name="filter_model_medical_product_request_order"
+                    string="Medical Product Request Order"
+                    domain="[('model', '=', 'medical.product.request.order')]"
+                />
+            </xpath>
+        </field>
+    </record>
+
+    <record id="medical_report_view_tree" model="ir.ui.view">
+        <field name="name">medical.report.view.tree (in medical_product_request)</field>
+        <field name="model">medical.report</field>
+        <field name="inherit_id" ref="medical_base.medical_report_view_tree" />
+        <field name="arch" type="xml">
+            <xpath expr="//tree" position="attributes">
+                <attribute
+                    name="decoration-muted"
+                >model == 'medical.product.request.order'</attribute>
+            </xpath>
+        </field>
+    </record>
+</odoo>

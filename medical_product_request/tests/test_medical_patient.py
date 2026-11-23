@@ -1,5 +1,7 @@
 # Copyright 2022 Creu Blanca
 
+import ast
+
 from odoo.tests.common import TransactionCase
 
 
@@ -51,3 +53,26 @@ class TestMedicalPatient(TransactionCase):
         self.assertEqual(action["context"]["default_patient_id"], self.patient.id)
         self.assertEqual(action["context"]["default_encounter_id"], self.encounter.id)
         self.assertEqual(action["context"]["default_category"], "inpatient")
+
+    def test_report_extra_buttons(self):
+        buttons = ast.literal_eval(self.patient.report_extra_buttons)
+        self.assertTrue(
+            any(b["name"] == "create_medical_product_request_order" for b in buttons)
+        )
+
+    def test_medical_report_view_actions(self):
+        medical_report = self.env["medical.report"].search(
+            [
+                ("model", "=", "medical.product.request.order"),
+                ("res_id", "=", self.external_product_request_order.id),
+            ]
+        )
+        self.assertTrue(medical_report)
+        self.assertEqual(
+            medical_report.get_formview_action(),
+            self.external_product_request_order.get_formview_action(),
+        )
+        self.assertEqual(
+            medical_report.open_document(),
+            self.external_product_request_order.open_document(),
+        )

@@ -28,6 +28,7 @@
         "views/medication_form.xml",
         "views/medical_administration_route.xml",
         "views/report_medical_product_request.xml",
+        "reports/medical_report.xml",
     ],
     "demo": ["demo/medical_product_request_demo.xml"],
 }
