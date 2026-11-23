@@ -1,5 +1,6 @@
 # Copyright 2021 CreuBlanca
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
+import ast
 from datetime import datetime, timedelta
 
 from odoo.exceptions import ValidationError
@@ -155,3 +156,26 @@ class TestMedicalPatientObservationButtons(TransactionCase):
 
     def test_preview(self):
         self.assertTrue(self.preview_test_medical_diagnostic_report(self.report))
+
+    def test_report_extra_buttons(self):
+        button = self.env.ref(
+            "medical_diagnostic_report.medical_patient_create_diagnostic_report_act_window"
+        )
+        buttons = ast.literal_eval(self.patient_1.report_extra_buttons)
+        self.assertTrue(any(b["name"] == button.id for b in buttons))
+
+    def test_medical_report_view_actions(self):
+        medical_report = self.env["medical.report"].search(
+            [
+                ("model", "=", "medical.diagnostic.report"),
+                ("res_id", "=", self.report.id),
+            ]
+        )
+        self.assertTrue(medical_report)
+        self.assertEqual(
+            medical_report.get_formview_action(),
+            self.report.get_formview_action(),
+        )
+        self.assertEqual(medical_report.open_document(), self.report.open_document())
+        self.assertTrue(medical_report.action_download_report())
+        self.assertTrue(self.report.download_report())
