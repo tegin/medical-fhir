@@ -224,9 +224,6 @@
             </search>
         </field>
     </record>
-    <!-- Views of the Prescription page of the patient (sub_view_widget), without
-         the buttons to create and export. Used through tree_view_ref and
-         kanban_view_ref. -->
     <record model="ir.ui.view" id="medical_product_request_order_patient_tree_view">
         <field
             name="name"
