@@ -25,6 +25,9 @@ class TestMedicalPatient(TransactionCase):
         self.patient.deceased_date = fields.Date.today()
         self.assertTrue(self.patient.is_deceased)
 
+    def test_report_extra_buttons(self):
+        self.assertEqual(self.patient.report_extra_buttons, "[]")
+
     def test_patient_link_partner(self):
         """Associate an existing partner for a patient"""
         partner = self.env["res.partner"].create({"name": "Test Partner"})

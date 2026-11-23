@@ -38,6 +38,11 @@ class MedicalPatient(models.Model):
         compute="_compute_is_deceased"
     )  # FHIR Field: deceasedBoolean
     patient_age = fields.Integer(compute="_compute_age")
+    report_extra_buttons = fields.Char(compute="_compute_report_extra_buttons")
+
+    def _compute_report_extra_buttons(self):
+        for rec in self:
+            rec.report_extra_buttons = "[]"
 
     @api.depends("deceased_date")
     def _compute_is_deceased(self):

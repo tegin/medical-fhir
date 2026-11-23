@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+
+    <t t-name="medical_base.ReportIconField" owl="1">
+        <i
+            t-if="props.record.data[props.name]"
+            t-attf-class="fa {{props.record.data[props.name]}}"
+            aria-hidden="true"
+        />
+    </t>
+</templates>

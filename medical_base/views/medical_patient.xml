@@ -476,10 +476,13 @@
                     </group>
                     <notebook>
                         <page name="report" string="Reports" icon="fa-file">
+                            <field name="report_extra_buttons" invisible="1" />
                             <widget
                                 name="sub_view_widget"
                                 model="medical.report"
                                 domain="[('patient_id', '=', id)]"
+                                context="{'search_default_filter_not_cancelled': 1}"
+                                extra-buttons-field="report_extra_buttons"
                             />
                         </page>
                         <page
