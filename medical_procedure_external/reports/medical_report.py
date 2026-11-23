@@ -25,4 +25,5 @@ class MedicalReport(models.Model):
             "date": "issued_date",
             "description": "name",
             "user_id": "issued_user_id",
+            "report_icon": "'fa-prescription'",
         }
