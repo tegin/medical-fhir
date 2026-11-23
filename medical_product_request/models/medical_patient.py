@@ -1,5 +1,6 @@
 # Copyright 2022 Creu Blanca
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
+import ast
 
 from odoo import _, fields, models
 
@@ -7,6 +8,26 @@ from odoo import _, fields, models
 class MedicalPatient(models.Model):
 
     _inherit = "medical.patient"
+
+    def _compute_report_extra_buttons(self):
+        res = super()._compute_report_extra_buttons()
+        for rec in self:
+            buttons = ast.literal_eval(rec.report_extra_buttons or "[]")
+            buttons.append(
+                {
+                    "name": "create_medical_product_request_order",
+                    "type": "object",
+                    "string": _("Prescription"),
+                    "icon": "fa-pills",
+                    "btnClass": "btn-orange",
+                    "context": {
+                        "default_category": "discharge",
+                        "default_patient_id": rec.id,
+                    },
+                }
+            )
+            rec.report_extra_buttons = repr(buttons)
+        return res
 
     external_product_request_order_ids = fields.One2many(
         comodel_name="medical.product.request.order",
