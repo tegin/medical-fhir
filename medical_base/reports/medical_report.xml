@@ -11,7 +11,27 @@
         <field name="model">medical.report</field>
         <field name="mode">primary</field>
         <field name="arch" type="xml">
-            <tree decoration-warning="is_draft" decoration-danger="is_cancelled">
+            <tree
+                class="o_medical_report_list"
+                decoration-warning="is_draft"
+                decoration-danger="is_cancelled"
+                create="0"
+                edit="0"
+                delete="0"
+                export_xlsx="0"
+            >
+                <field name="model" invisible="1" />
+                <field name="report_icon" widget="fa_icon" string=" " />
+                <field name="id" widget="open_document_viewer" string=" " />
+                <button
+                    type="object"
+                    name="action_download_report"
+                    class="btn btn-sm btn-secondary"
+                    icon="fa-duotone fa-file-pdf"
+                    title="Download"
+                    attrs="{'invisible': [('has_download_report', '=', False)]}"
+                />
+                <field name="has_download_report" invisible="1" />
                 <field name="internal_identifier" />
                 <field name="description" />
                 <field name="user_id" />
@@ -19,6 +39,26 @@
                 <field name="is_draft" invisible="1" />
                 <field name="is_cancelled" invisible="1" />
             </tree>
+        </field>
+    </record>
+
+    <record id="medical_report_view_search" model="ir.ui.view">
+        <field name="name">medical.report.view.search</field>
+        <field name="model">medical.report</field>
+        <field name="mode">primary</field>
+        <field name="arch" type="xml">
+            <search>
+                <filter
+                    name="filter_not_cancelled"
+                    string="Not Cancelled"
+                    domain="[('is_cancelled', '=', False)]"
+                />
+                <filter
+                    name="filter_cancelled"
+                    string="Cancelled"
+                    domain="[('is_cancelled', '=', True)]"
+                />
+            </search>
         </field>
     </record>
 

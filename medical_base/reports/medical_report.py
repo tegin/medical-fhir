@@ -12,16 +12,20 @@ class MedicalReport(models.Model):
     _description = "Medical Report"
     _auto = False
     _log_access = True
+    _order = "report_icon, has_date DESC, date DESC"
 
     internal_identifier = fields.Char()
-    patient_id = fields.Many2one("res.partner")
+    patient_id = fields.Many2one("medical.patient")
     date = fields.Datetime()
+    has_date = fields.Boolean()
     is_draft = fields.Boolean()
     is_cancelled = fields.Boolean()
     res_id = fields.Integer()
     user_id = fields.Many2one("res.users")
     model = fields.Selection(selection=[])
     description = fields.Text()
+    has_download_report = fields.Boolean()
+    report_icon = fields.Char()
 
     def _queries(self):
         return []
@@ -40,12 +44,26 @@ class MedicalReport(models.Model):
             fields["res_id"] = "id"
             fields["model"] = f"'{related_self._name}'"
             fields.update(getattr(self, f"_basic_query_{related_self._table}_fields")())
+            fields["has_date"] = f"({fields['date']} IS NOT NULL)"
             return f"""
                 SELECT {', '.join([f'{value} as {field}' for field, value in fields.items()])}
                 FROM {related_self._table}
             """
 
         return basic_query
+
+    def get_formview_action(self, access_uid=None):
+        self.ensure_one()
+        record = self.env[self.model].browse(self.res_id)
+        return record.get_formview_action(access_uid=access_uid)
+
+    def open_document(self):
+        self.ensure_one()
+        return self.env[self.model].browse(self.res_id).open_document()
+
+    def action_download_report(self):
+        self.ensure_one()
+        return self.env[self.model].browse(self.res_id).download_report()
 
     def init(self):
         queries = self._queries()

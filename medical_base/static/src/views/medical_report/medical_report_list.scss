@@ -1,0 +1,32 @@
+.o_medical_report_list {
+    .o_fa_icon_cell,
+    .o_open_document_viewer_cell {
+        width: 1%;
+        padding-left: 2px !important;
+        padding-right: 2px !important;
+        white-space: nowrap;
+    }
+
+    .o_fa_icon_cell {
+        padding-left: 10px !important;
+    }
+
+    .o_data_row {
+        // decoration-success: Reports (medical.diagnostic.report)
+        &.text-success {
+            background-color: color-mix(in srgb, var(--green) 20%, transparent);
+        }
+        // decoration-info: External Procedures (medical.procedure.external.request)
+        &.text-info {
+            background-color: color-mix(in srgb, var(--yellow) 20%, transparent);
+        }
+        // decoration-muted: Prescription (medical.product.request.order)
+        &.text-muted {
+            background-color: color-mix(in srgb, var(--orange) 20%, transparent);
+        }
+        // decoration-primary: Laboratory (medical.laboratory.report)
+        &.text-primary {
+            background-color: color-mix(in srgb, var(--blue) 20%, transparent);
+        }
+    }
+}
