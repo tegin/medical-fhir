@@ -64,11 +64,6 @@
     font-size: 10px;
 }
 .o_procedure_external_request_template_composition {
-    // wkhtmltopdf does not reliably position absolutely-positioned
-    // pseudo-elements inside <li>, so the checkbox drawn by the editor's
-    // default checklist css ends up stacked separately from the text
-    // lines. Render the checkbox inline instead, which wkhtmltopdf
-    // handles consistently.
     .o_checklist {
         padding-left: 0;
         > li {
@@ -96,11 +91,6 @@
                     text-align: center;
                 }
 
-                // web/.../reports/report.scss duplicates this checklist
-                // styling with a separate, absolutely-positioned ::after
-                // checkmark that the override above does not touch.
-                // Disable it so it doesn't leave a stray mark next to the
-                // checkbox.
                 &::after {
                     content: none;
                 }

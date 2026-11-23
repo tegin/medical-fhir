@@ -122,9 +122,6 @@
             </search>
         </field>
     </record>
-    <!-- Views of the External Procedures page of the patient (sub_view_widget),
-         without the buttons to create and export. Used through tree_view_ref and
-         kanban_view_ref. -->
     <record
         model="ir.ui.view"
         id="medical_procedure_external_request_patient_tree_view"
