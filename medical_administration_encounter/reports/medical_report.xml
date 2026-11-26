@@ -17,4 +17,15 @@
         </field>
     </record>
 
+    <record id="medical_report_view_search" model="ir.ui.view">
+        <field name="name">medical.report.view.search</field>
+        <field name="model">medical.report</field>
+        <field name="inherit_id" ref="medical_base.medical_report_view_search" />
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <field name="encounter_id" />
+            </xpath>
+        </field>
+    </record>
+
 </odoo>
