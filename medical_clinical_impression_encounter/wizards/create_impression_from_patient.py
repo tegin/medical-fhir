@@ -12,7 +12,6 @@ class CreateImpressionFromPatient(models.TransientModel):
     encounter_id = fields.Many2one(
         "medical.encounter",
         required=True,
-        compute="_compute_default_encounter",
     )
     show_encounter_warning = fields.Boolean(default=False)
     encounter_warning = fields.Char(
@@ -26,8 +25,7 @@ class CreateImpressionFromPatient(models.TransientModel):
         return result
 
     @api.onchange("patient_id")
-    @api.depends_context("default_encounter_id")
-    def _compute_default_encounter(self):
+    def _onchange_patient_set_default_encounter(self):
         for record in self:
             if self.env.context.get("default_encounter_id"):
                 record.encounter_id = self.env.context.get("default_encounter_id")

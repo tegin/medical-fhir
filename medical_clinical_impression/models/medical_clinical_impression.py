@@ -1,8 +1,10 @@
 # Copyright 2021 Creu Blanca
 # License AGPL-3.0 or later (http://www.gnu.org/licenses/agpl).
 
+from markupsafe import Markup
+
 from odoo import _, api, fields, models
-from odoo.exceptions import AccessError
+from odoo.exceptions import AccessError, UserError
 
 
 class MedicalClinicalImpression(models.Model):
@@ -172,7 +174,7 @@ class MedicalClinicalImpression(models.Model):
             "validation_user_id": self.env.user.id,
         }
 
-    def validate_clinical_impression(self):
+    def validate_clinical_impression(self, **kwargs):
         self.ensure_one()
         if self.fhir_state == "cancelled" and not self.can_revalidate:
             raise AccessError(
@@ -181,7 +183,7 @@ class MedicalClinicalImpression(models.Model):
                     " impression."
                 )
             )
-        self.write(self._validate_clinical_impression_fields())
+        self.write(self._validate_clinical_impression_fields(**kwargs))
         self._create_conditions_from_findings()
         self._create_allergies_from_findings()
 
@@ -205,14 +207,69 @@ class MedicalClinicalImpression(models.Model):
 
     def action_create_clinical_impression_report(self):
         self.ensure_one()
-        action = self.env["ir.actions.act_window"]._for_xml_id(
-            "medical_diagnostic_report.medical_patient_create_diagnostic_report_act_window"
+        return self.action_create_clinical_impressions_report()
+
+    def action_create_clinical_impressions_report(self):
+        if not self:
+            raise UserError(_("Select at least one clinical impression."))
+        patients = self.mapped("patient_id")
+        if len(patients) > 1:
+            raise UserError(
+                _(
+                    "All the selected clinical impressions must belong to the"
+                    " same patient."
+                )
+            )
+        report = self.env["medical.diagnostic.report"].create(
+            self._get_diagnostic_report_vals(patients)
         )
-        action["context"] = {
-            "default_patient_id": self.patient_id.id,
-            "clinical_impression_id": self.id,
-        }
+        summary_html = self._get_impression_summary_html(self)
+        if summary_html:
+            report.write(
+                {
+                    "composition": (report.composition or "") + summary_html,
+                    "with_composition": True,
+                }
+            )
+        action = report.get_formview_action()
+        action["context"] = {}
         return action
+
+    def _get_diagnostic_report_vals(self, patient):
+        return {
+            "patient_id": patient.id,
+            "lang": self.env.user.lang,
+            "performer_id": self.env.user.partner_id.id,
+        }
+
+    def _get_impression_summary_html(self, impressions):
+        if not impressions:
+            return Markup("")
+        fields_info = impressions.fields_get(["description", "summary"])
+        multiple = len(impressions) > 1
+        parts = []
+        for impression in impressions:
+            impression_parts = []
+            if impression.description:
+                impression_parts.append(
+                    Markup("<p><b>%s</b><br/>%s</p>")
+                    % (
+                        fields_info["description"]["string"],
+                        Markup(impression.description),
+                    )
+                )
+            if impression.summary:
+                impression_parts.append(
+                    Markup("<p><b>%s</b><br/>%s</p>")
+                    % (fields_info["summary"]["string"], impression.summary)
+                )
+            if impression_parts:
+                if multiple:
+                    parts.append(
+                        Markup("<p><b>%s</b></p>") % impression.internal_identifier
+                    )
+                parts.extend(impression_parts)
+        return Markup("").join(parts)
 
     def impression_family_history(self):
         return {

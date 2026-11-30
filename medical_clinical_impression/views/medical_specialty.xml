@@ -1,9 +1,5 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <odoo>
-    <!-- Views of the Impression page of the patient (sub_view_widget), without
-         the buttons to create and export. Used through tree_view_ref and
-         kanban_view_ref. The impression fields are computed with the patient_id
-         of the context. -->
     <record model="ir.ui.view" id="medical_specialty_patient_tree_view">
         <field
             name="name"

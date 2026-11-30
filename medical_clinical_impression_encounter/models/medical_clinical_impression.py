@@ -30,3 +30,36 @@ class MedicalClinicalImpression(models.Model):
                 if default_encounter == rec.encounter_id.id:
                     current_encounter = True
             rec.current_encounter = current_encounter
+
+    def _get_diagnostic_report_vals(self, patient):
+        vals = super()._get_diagnostic_report_vals(patient)
+        encounter = self.mapped("encounter_id")[:1]
+        if encounter:
+            vals["encounter_id"] = encounter.id
+        return vals
+
+    def impression_view_prescriptions(self):
+        self.ensure_one()
+        return {
+            "type": "ir.actions.act_window",
+            "name": "Prescriptions",
+            "view_type": "form",
+            "view_mode": "tree,form",
+            "res_model": "medical.product.request.order",
+            "domain": [("encounter_id", "=", self.encounter_id.id)],
+            "views": [
+                (
+                    self.env.ref(
+                        "medical_product_request.medical_product_request_order_tree_view"
+                    ).id,
+                    "tree",
+                ),
+                (
+                    self.env.ref(
+                        "medical_product_request.medical_product_request_order_form_view"
+                    ).id,
+                    "form",
+                ),
+            ],
+            "target": "current",
+        }
