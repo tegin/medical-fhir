@@ -146,6 +146,31 @@ class TestClinicalImpression(TransactionCase):
         self.patient.invalidate_recordset()
         self.assertEqual(self.patient.medical_allergies_count, 0)
 
+    def test_create_clinical_impression_report_sets_encounter(self):
+        impression = self.env["medical.clinical.impression"].create(
+            {
+                "patient_id": self.patient.id,
+                "encounter_id": self.encounter.id,
+                "specialty_id": self.specialty_cardiology.id,
+                "summary": "Summary 1",
+            }
+        )
+        action = impression.action_create_clinical_impression_report()
+        report = self.env[action["res_model"]].browse(action["res_id"])
+        self.assertEqual(report.encounter_id.id, self.encounter.id)
+
+    def test_impression_view_prescriptions(self):
+        impression = self.env["medical.clinical.impression"].create(
+            {
+                "patient_id": self.patient.id,
+                "encounter_id": self.encounter.id,
+                "specialty_id": self.specialty_cardiology.id,
+            }
+        )
+        action = impression.impression_view_prescriptions()
+        self.assertEqual(action["res_model"], "medical.product.request.order")
+        self.assertEqual(action["domain"], [("encounter_id", "=", self.encounter.id)])
+
     def test_compute_current_encounter(self):
         impression = self.env["medical.clinical.impression"].create(
             {
