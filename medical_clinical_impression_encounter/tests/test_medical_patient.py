@@ -19,13 +19,14 @@ class TestMedicalPatient(TransactionCase):
         )
 
     def test_create_impression_from_patient_without_encounter(self):
+        wizard = self.env["create.impression.from.patient"].new(
+            {
+                "patient_id": self.patient.id,
+                "specialty_id": self.specialty_cardiology.id,
+            }
+        )
         with self.assertRaises(ValidationError):
-            self.env["create.impression.from.patient"].create(
-                {
-                    "patient_id": self.patient.id,
-                    "specialty_id": self.specialty_cardiology.id,
-                }
-            ).generate()
+            wizard._onchange_patient_set_default_encounter()
 
     def test_create_impression_from_patient_with_old_encounter(self):
         with freezegun.freeze_time("2022-01-01"):
@@ -81,14 +82,22 @@ class TestMedicalPatient(TransactionCase):
             )
         self.patient.invalidate_recordset()
         with freezegun.freeze_time("2022-02-03"):
-            wizard = self.env["create.impression.from.patient"].create(
+            wizard = self.env["create.impression.from.patient"].new(
                 {
                     "patient_id": self.patient.id,
                     "specialty_id": self.specialty_cardiology.id,
                 }
             )
+            wizard._onchange_patient_set_default_encounter()
             self.assertEqual(wizard.encounter_id.id, self.encounter_recent.id)
             self.assertFalse(wizard.show_encounter_warning)
+            wizard = self.env["create.impression.from.patient"].create(
+                {
+                    "patient_id": self.patient.id,
+                    "encounter_id": wizard.encounter_id.id,
+                    "specialty_id": self.specialty_cardiology.id,
+                }
+            )
         action = wizard.generate()
         self.assertEqual("medical.clinical.impression", action.get("res_model"))
         self.assertEqual(
