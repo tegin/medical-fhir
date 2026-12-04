@@ -28,7 +28,7 @@
         <field name="arch" type="xml">
             <xpath expr="//tree" position="attributes">
                 <attribute
-                    name="decoration-info"
+                    name="decoration-mr-external"
                 >model == 'medical.procedure.external.request'</attribute>
             </xpath>
         </field>
