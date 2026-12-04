@@ -25,14 +25,14 @@ def _patch_tree_view_schema():
     try:
         with tools.file_open(os.path.join("base", "rng", "tree_view.rng")) as frng:
             relaxng_doc = etree.parse(frng)
-    except Exception:
+    except Exception:  # pragma: no cover
         _logger.exception("Failed to load tree_view.rng for patching")
         return
 
     tree_element = relaxng_doc.find(
         ".//{%s}define[@name='tree']/{%s}element[@name='tree']" % (_RNG_NS, _RNG_NS)
     )
-    if tree_element is None:
+    if tree_element is None:  # pragma: no cover
         _logger.error("Could not find the <tree> element definition in tree_view.rng")
         return
 
@@ -42,7 +42,7 @@ def _patch_tree_view_schema():
 
     try:
         view_validation._relaxng_cache["tree"] = etree.RelaxNG(relaxng_doc)
-    except Exception:
+    except Exception:  # pragma: no cover
         _logger.exception("Failed to compile the patched tree_view.rng schema")
 
 
