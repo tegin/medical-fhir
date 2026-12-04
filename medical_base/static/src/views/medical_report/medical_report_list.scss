@@ -12,20 +12,20 @@
     }
 
     .o_data_row {
-        // decoration-success: Reports (medical.diagnostic.report)
-        &.text-success {
+        // decoration-mr-report: Reports (medical.diagnostic.report)
+        &.text-mr-report {
             background-color: color-mix(in srgb, var(--green) 20%, transparent);
         }
-        // decoration-info: External Procedures (medical.procedure.external.request)
-        &.text-info {
+        // decoration-mr-external: External Procedures (medical.procedure.external.request)
+        &.text-mr-external {
             background-color: color-mix(in srgb, var(--yellow) 20%, transparent);
         }
-        // decoration-muted: Prescription (medical.product.request.order)
-        &.text-muted {
+        // decoration-mr-prescription: Prescription (medical.product.request.order)
+        &.text-mr-prescription {
             background-color: color-mix(in srgb, var(--orange) 20%, transparent);
         }
-        // decoration-primary: Laboratory (medical.laboratory.report)
-        &.text-primary {
+        // decoration-mr-laboratory: Laboratory (medical.laboratory.report)
+        &.text-mr-laboratory {
             background-color: color-mix(in srgb, var(--blue) 20%, transparent);
         }
     }
