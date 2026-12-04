@@ -26,7 +26,7 @@
         <field name="arch" type="xml">
             <xpath expr="//tree" position="attributes">
                 <attribute
-                    name="decoration-muted"
+                    name="decoration-mr-prescription"
                 >model == 'medical.product.request.order'</attribute>
             </xpath>
         </field>
