@@ -38,7 +38,9 @@ class MedicalReport(models.Model):
                     field.name if related_self._fields.get(field.name) else "NULL"
                 )
                 for field in self._fields.values()
-                if field.store and field.name not in ["id", "res_id", "model"]
+                if field.store
+                and field.name not in ["id", "res_id", "model"]
+                and field.type not in ["many2many", "one2many"]
             }
             fields["id"] = f"id * {total} + {index}"
             fields["res_id"] = "id"
