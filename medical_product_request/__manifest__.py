@@ -31,4 +31,10 @@
         "reports/medical_report.xml",
     ],
     "demo": ["demo/medical_product_request_demo.xml"],
+    "assets": {
+        "web.assets_backend": [
+            "medical_product_request/static/src/views/**/*.esm.js",
+            "medical_product_request/static/src/views/**/*.scss",
+        ],
+    },
 }

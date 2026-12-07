@@ -190,10 +190,11 @@ class MedicalProductRequestOrder(models.Model):
             "defaultSource": url,
         }
 
+    def _get_preview_prescription_report(self):
+        return "medical_product_request.action_report_medical_product_request"
+
     def preview_prescription_report(self):
-        return self.env.ref(
-            "cb_medical_product_request.spanish_prescription_report"
-        ).report_action(self)
+        return self.env.ref(self._get_preview_prescription_report()).report_action(self)
 
     def download_report(self):
         self.ensure_one()
