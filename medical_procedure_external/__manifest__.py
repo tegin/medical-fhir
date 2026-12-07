@@ -40,6 +40,8 @@
         "web.assets_backend": [
             "medical_procedure_external/static/src/scss/"
             "medical_procedure_external_backend.scss",
+            "medical_procedure_external/static/src/views/**/*.scss",
+            "medical_procedure_external/static/src/views/**/*.esm.js",
         ],
     },
     "demo": ["demo/medical_procedure_external.xml"],
