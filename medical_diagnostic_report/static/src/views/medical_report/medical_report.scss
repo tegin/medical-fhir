@@ -1,0 +1,23 @@
+.o_medical_report_list,
+.o_kanban_renderer.o_medical_report_kanban .o_kanban_record {
+    .o_medical_medical_diagnostic_report {
+        background-color: color-mix(in srgb, var(--green) 20%, var(--white));
+        .btn-secondary {
+            background-color: color-mix(in srgb, var(--green) 40%, var(--white));
+            border-color: color-mix(in srgb, var(--green) 40%, var(--white));
+            &:hover {
+                background-color: color-mix(in srgb, var(--green) 60%, var(--white));
+                border-color: color-mix(in srgb, var(--green) 60%, var(--white));
+            }
+        }
+    }
+}
+.o_medical_report_buttons {
+    .btn.btn-medical-diagnostic-report {
+        background-color: color-mix(in srgb, var(--green) 60%, var(--white));
+        color: var(--white);
+        &:hover {
+            background-color: color-mix(in srgb, var(--green) 80%, var(--white));
+        }
+    }
+}
