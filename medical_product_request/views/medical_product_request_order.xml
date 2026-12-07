@@ -328,6 +328,17 @@
     </record>
     <record
         model="ir.actions.act_window"
+        id="external_medical_product_request_order_new_act_window"
+    >
+        <field name="name">External Prescriptions</field>
+        <field name="res_model">medical.product.request.order</field>
+        <field name="view_mode">form</field>
+        <field
+            name="context"
+        >{'search_default_not_cancelled':1, 'default_category': 'discharge', 'default_patient_id': active_id}</field>
+    </record>
+    <record
+        model="ir.actions.act_window"
         id="internal_medical_product_request_order_act_window"
     >
         <field name="name">Internal Medical Orders</field>

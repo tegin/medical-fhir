@@ -196,14 +196,14 @@ class TestMedicalProductRequestOrder(TransactionCase):
         self.assertEqual(product_request_order_2.encounter_id.id, encounter.id)
 
     def test_preview_prescription_report(self):
-        # The report xmlid (cb_medical_product_request.spanish_prescription_report)
+        # The report xmlid (medical_product_request.action_report_medical_product_request)
         # is defined in a module that depends on this one, not the other way
         # around, so env.ref is mocked to keep this test independent from it.
         report = mock.MagicMock()
         with mock.patch.object(type(self.env), "ref", return_value=report) as ref:
             result = self.external_product_request_order.preview_prescription_report()
         ref.assert_called_once_with(
-            "cb_medical_product_request.spanish_prescription_report"
+            "medical_product_request.action_report_medical_product_request"
         )
         report.report_action.assert_called_once_with(
             self.external_product_request_order
