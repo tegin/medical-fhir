@@ -481,7 +481,7 @@
                                 name="sub_view_widget"
                                 model="medical.report"
                                 domain="[('patient_id', '=', id)]"
-                                context="{'search_default_filter_not_cancelled': 1}"
+                                context="{'search_default_filter_not_cancelled': 1, 'default_patient_id': id, 'active_id': id, 'active_ids': [id]}"
                                 extra-buttons-field="report_extra_buttons"
                             />
                         </page>

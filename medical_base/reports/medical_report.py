@@ -14,6 +14,7 @@ class MedicalReport(models.Model):
     _log_access = True
     _order = "report_icon, has_date DESC, date DESC"
 
+    css_class = fields.Char(compute="_compute_css_class")
     internal_identifier = fields.Char()
     patient_id = fields.Many2one("medical.patient")
     date = fields.Datetime()
@@ -26,6 +27,13 @@ class MedicalReport(models.Model):
     description = fields.Text()
     has_download_report = fields.Boolean()
     report_icon = fields.Char()
+
+    def _compute_css_class(self):
+        for record in self:
+            record.css_class = record._get_css_class()
+
+    def _get_css_class(self):
+        return f"o_medical_{self.model.replace('.', '_')}" if self.model else ""
 
     def _queries(self):
         return []
