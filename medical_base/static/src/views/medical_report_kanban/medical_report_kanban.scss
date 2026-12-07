@@ -1,0 +1,10 @@
+.o_medical_report_kanban {
+    .o_kanban_record {
+        .o_medical_draft {
+            color: var(--orange);
+        }
+        .o_medical_cancelled {
+            color: var(--red);
+        }
+    }
+}

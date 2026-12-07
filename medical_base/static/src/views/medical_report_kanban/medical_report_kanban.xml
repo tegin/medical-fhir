@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t t-name="medical_base.MedicalReportKanbanView.Buttons" owl="1">
+        <div
+            class="o_list_buttons o_medical_report_buttons d-flex"
+            role="toolbar"
+            aria-label="Main actions"
+        >
+            <t t-foreach="reportButtonsOrdered" t-as="button" t-key="button.id">
+                <button
+                    type="button"
+                    t-attf-class="mx-1 btn {{button.class}}"
+                    t-on-click.stop="() => this.onClickHeaderMedicalButton(button)"
+                >
+                    <i t-attf-class="fa {{button.icon}}" t-if="button.icon" />
+                    <t t-esc="button.description" t-else="" />
+                </button>
+            </t>
+        </div>
+    </t>
+</templates>
