@@ -7,13 +7,19 @@ from odoo import api, fields, models
 class MedicalClinicalImpression(models.Model):
     _inherit = "medical.clinical.impression"
 
-    encounter_id = fields.Many2one("medical.encounter", required=True, readonly=True)
+    encounter_id = fields.Many2one("medical.encounter", readonly=True)
     # FHIR: encounter
 
     patient_id = fields.Many2one(
-        related="encounter_id.patient_id", readonly=True, states={}, store=True
+        compute="_compute_patient_id", readonly=True, states={}, store=True
     )
     # FHIR: patient
+
+    @api.depends("encounter_id")
+    def _compute_patient_id(self):
+        for rec in self:
+            if rec.encounter_id:
+                rec.patient_id = rec.encounter_id.patient_id
 
     current_encounter = fields.Boolean(
         help="This field is only used to stand out the impressions "
