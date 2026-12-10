@@ -13,7 +13,7 @@
                 <filter
                     name="filter_model_medical_diagnostic_report"
                     string="Medical Diagnostic Report"
-                    domain="[('model', '=', 'medical.diagnostic.report')]"
+                    domain="[('kind', '=', 'medical.diagnostic.report')]"
                 />
             </xpath>
         </field>
