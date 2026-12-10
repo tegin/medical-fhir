@@ -13,7 +13,7 @@
                 <filter
                     name="filter_model_medical_procedure_external_request"
                     string="External Procedure"
-                    domain="[('model', '=', 'medical.procedure.external.request')]"
+                    domain="[('kind', '=', 'medical.procedure.external.request')]"
                 />
             </xpath>
         </field>

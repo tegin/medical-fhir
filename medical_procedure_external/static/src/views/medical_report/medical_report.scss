@@ -1,22 +1,15 @@
-.o_medical_report_list,
-.o_kanban_renderer.o_medical_report_kanban .o_kanban_record {
-    .o_medical_medical_procedure_external_request {
-        background-color: color-mix(in srgb, var(--yellow) 20%, var(--white));
-        .btn-secondary {
-            background-color: color-mix(in srgb, var(--yellow) 40%, var(--white));
-            border-color: color-mix(in srgb, var(--yellow) 40%, var(--white));
-            &:hover {
-                background-color: color-mix(in srgb, var(--yellow) 60%, var(--white));
-                border-color: color-mix(in srgb, var(--yellow) 60%, var(--white));
-            }
+.o_medical_report_buttons {
+    .btn.btn-medical-procedure-external-request {
+        background-color: #f3e8ff;
+        color: #7e22ce;
+        &:hover {
+            background-color: #7e22ce;
+            color: white;
         }
     }
 }
-.o_medical_report_buttons {
-    .btn.btn-medical-procedure-external-request {
-        background-color: color-mix(in srgb, var(--yellow) 60%, var(--white));
-        &:hover {
-            background-color: color-mix(in srgb, var(--yellow) 80%, var(--white));
-        }
-    }
+.fa.o_medical_medical_procedure_external_request {
+    background-color: #7e22ce;
+    border-radius: 25%;
+    color: white;
 }
