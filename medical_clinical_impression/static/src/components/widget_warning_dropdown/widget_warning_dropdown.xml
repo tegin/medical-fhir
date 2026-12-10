@@ -6,7 +6,7 @@
                 <div class="col-1" />
                 <div class="col-10 o_warning_conditions">
                     <div
-                        t-foreach="props.value"
+                        t-foreach="props.value or {}"
                         t-as="condition_id"
                         t-key="condition_id"
                     >

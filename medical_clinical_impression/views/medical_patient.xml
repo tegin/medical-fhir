@@ -164,16 +164,6 @@
                     icon="fa-stethoscope"
                     class="o_notebook_cyan"
                 >
-                    <div class="mb-2">
-                        <button
-                            type="object"
-                            name="action_view_clinical_impressions"
-                            class="oe_stat_button btn-secondary"
-                            icon="fa-stethoscope"
-                            string="View all"
-                        >
-                        </button>
-                    </div>
                     <widget
                         name="sub_view_widget"
                         model="medical.specialty"

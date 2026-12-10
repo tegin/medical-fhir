@@ -37,6 +37,8 @@
             "medical_clinical_impression/static/src/components/**/*.xml",
             "medical_clinical_impression/static/src/components/**/*.scss",
             "medical_clinical_impression/static/src/actions/**/*.esm.js",
+            "medical_clinical_impression/static/src/views/**/*.esm.js",
+            "medical_clinical_impression/static/src/views/**/*.xml",
         ],
     },
 }
