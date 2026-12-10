@@ -12,9 +12,9 @@ class MedicalReport(models.Model):
     _description = "Medical Report"
     _auto = False
     _log_access = True
-    _order = "report_icon, has_date DESC, date DESC"
+    _order = "date DESC"
 
-    css_class = fields.Char(compute="_compute_css_class")
+    kind = fields.Char()
     internal_identifier = fields.Char()
     patient_id = fields.Many2one("medical.patient")
     date = fields.Datetime()
@@ -27,13 +27,6 @@ class MedicalReport(models.Model):
     description = fields.Text()
     has_download_report = fields.Boolean()
     report_icon = fields.Char()
-
-    def _compute_css_class(self):
-        for record in self:
-            record.css_class = record._get_css_class()
-
-    def _get_css_class(self):
-        return f"o_medical_{self.model.replace('.', '_')}" if self.model else ""
 
     def _queries(self):
         return []
@@ -53,6 +46,7 @@ class MedicalReport(models.Model):
             fields["id"] = f"id * {total} + {index}"
             fields["res_id"] = "id"
             fields["model"] = f"'{related_self._name}'"
+            fields["kind"] = f"'{related_self._name}'"
             fields.update(getattr(self, f"_basic_query_{related_self._table}_fields")())
             fields["has_date"] = f"({fields['date']} IS NOT NULL)"
             return f"""
