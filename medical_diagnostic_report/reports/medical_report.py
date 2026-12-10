@@ -24,5 +24,5 @@ class MedicalReport(models.Model):
             "description": "name",
             "user_id": "issued_user_id",
             "has_download_report": "true",
-            "report_icon": "'fa-file-medical-alt'",
+            "report_icon": "'fa-stethoscope o_medical_medical_diagnostic_report'",
         }
