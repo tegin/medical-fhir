@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+    <t
+        t-name="medical_clinical_impression.ImpressionSpecialtyListView.Buttons"
+        t-inherit="web.ListView.Buttons"
+        t-inherit-mode="primary"
+        owl="1"
+    >
+        <xpath expr="//button[hasclass('o_list_button_add')]" position="replace">
+            <button
+                type="button"
+                class="btn btn-primary o_list_button_add"
+                data-hotkey="c"
+                t-on-click="onClickCreate"
+                data-bounce-button=""
+            >
+                Impression
+            </button>
+        </xpath>
+        <xpath expr="//div[hasclass('o_list_buttons')]" position="inside">
+            <button
+                type="button"
+                class="mx-1 btn btn-clinical-impression-view-all"
+                t-on-click="onClickViewAllImpressions"
+            >
+                <i class="fa fa-stethoscope" />
+                <t t-esc="' View all'" />
+            </button>
+        </xpath>
+    </t>
+    <t
+        t-name="medical_clinical_impression.ImpressionSpecialtyKanbanView.Buttons"
+        t-inherit="web.KanbanView.Buttons"
+        t-inherit-mode="primary"
+        owl="1"
+    >
+        <xpath expr="//button[hasclass('o-kanban-button-new')]" position="replace">
+            <button
+                type="button"
+                class="btn btn-primary o-kanban-button-new"
+                accesskey="c"
+                t-on-click="() => this.createRecord(null)"
+                data-bounce-button=""
+            >
+                Impression
+            </button>
+        </xpath>
+        <xpath expr="//div[hasclass('o_cp_buttons')]" position="inside">
+            <button
+                type="button"
+                class="mx-1 btn btn-clinical-impression-view-all"
+                t-on-click="onClickViewAllImpressions"
+            >
+                <i class="fa fa-stethoscope" />
+                <t t-esc="' View all'" />
+            </button>
+        </xpath>
+    </t>
+</templates>
