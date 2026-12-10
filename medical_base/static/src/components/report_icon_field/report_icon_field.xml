@@ -4,7 +4,7 @@
     <t t-name="medical_base.ReportIconField" owl="1">
         <i
             t-if="props.record.data[props.name]"
-            t-attf-class="fa {{props.record.data[props.name]}}"
+            t-attf-class="fa {{props.class}} {{props.record.data[props.name]}}"
             aria-hidden="true"
         />
     </t>
