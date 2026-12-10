@@ -13,23 +13,9 @@
                 <filter
                     name="filter_model_medical_product_request_order"
                     string="Medical Product Request Order"
-                    domain="[('model', '=', 'medical.product.request.order')]"
+                    domain="[('kind', '=', 'medical.product.request.order')]"
                 />
             </xpath>
         </field>
     </record>
-<!--
-    <record id="medical_report_view_tree" model="ir.ui.view">
-        <field name="name">medical.report.view.tree (in medical_product_request)</field>
-        <field name="model">medical.report</field>
-        <field name="inherit_id" ref="medical_base.medical_report_view_tree" />
-        <field name="arch" type="xml">
-            <xpath expr="//tree" position="attributes">
-                <attribute
-                    name="decoration-mr-prescription"
-                >model == 'medical.product.request.order'</attribute>
-            </xpath>
-        </field>
-    </record>
-    -->
 </odoo>
