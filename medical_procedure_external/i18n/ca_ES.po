@@ -1,0 +1,716 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* medical_procedure_external
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"Language: ca_ES\n"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.procedure_external_request_base_layout
+msgid ""
+"<i class=\"fa fa-map-marker fa-fw\" role=\"img\" aria-label=\"Address\" "
+"title=\"Address\"/>"
+msgstr "<i class=\"fa fa-map-marker fa-fw\" role=\"img\" aria-label=\"Adreça\" title=\"Adreça\"/>"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.procedure_external_request_layout_preview
+msgid "<span>MPER000000(0)</span>"
+msgstr "<span>MPER000000(0)</span>"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.procedure_external_request_layout_preview
+msgid "<span>MPER000000</span>"
+msgstr "<span>MPER000000</span>"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.procedure_external_request_layout_preview
+msgid "<span>Template Patient Name</span>"
+msgstr "<span>Nom de pacient de plantilla</span>"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_base
+msgid ""
+"<strong>Age:</strong>\n"
+"                        <span name=\"patient_age_value\"/>"
+msgstr "<strong>Edat:</strong>\n                        <span name=\"patient_age_value\"/>"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_base
+msgid ""
+"<strong>Date:</strong>\n"
+"                        <span name=\"occurrence_date_value\"/>"
+msgstr "<strong>Data:</strong>\n                        <span name=\"occurrence_date_value\"/>"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_base
+msgid ""
+"<strong>Origin:</strong>\n"
+"                        <span name=\"patient_origin_value\"/>"
+msgstr "<strong>Origen:</strong>\n                        <span name=\"patient_origin_value\"/>"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_base
+msgid ""
+"<strong>VAT:</strong>\n"
+"                        <span class=\"m-0\" name=\"vat_value\"/>"
+msgstr "<strong>NIF:</strong>\n                        <span class=\"m-0\" name=\"vat_value\"/>"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__message_needaction
+msgid "Action Needed"
+msgstr "Acció necessària"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request_template__active
+msgid "Active"
+msgstr "Actiu"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__activity_ids
+msgid "Activities"
+msgstr "Activitats"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__activity_definition_id
+msgid "Activity Definition"
+msgstr "Definició d'Activitat"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Decoració de l'activitat d'excepció"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__activity_state
+msgid "Activity State"
+msgstr "Estat de l'activitat"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Icona de tipus d'activitat"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_template_form_view
+msgid "Archived"
+msgstr "Arxivat"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_form_view
+msgid "Are you sure you want to cancel this external request?"
+msgstr "Esteu segur que voleu cancel·lar aquesta sol·licitud externa?"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_form_view
+msgid "Are you sure you want to validate this external request?"
+msgstr "Esteu segur que voleu validar aquesta sol·licitud externa?"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__message_attachment_count
+msgid "Attachment Count"
+msgstr "Nombre d'adjunts"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_encounter_create_external_request_form_view
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_patient_create_external_request_form_view
+msgid "Cancel"
+msgstr "Cancel·la"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_form_view
+msgid "Cancel request"
+msgstr "Cancel·la la sol·licitud"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_form_view
+msgid "Cancelled"
+msgstr "Cancel·lat"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__cancel_date
+msgid "Cancelled Date"
+msgstr "Data de cancel·lació"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__cancel_user_id
+msgid "Cancelled by User"
+msgstr "Cancel·lat per l'usuari"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__composition
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request_template__composition
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_form_view
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_template_form_view
+msgid "Composition"
+msgstr "Composició"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_encounter_create_external_request_form_view
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_patient_create_external_request_form_view
+msgid "Create"
+msgstr "Crea"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_encounter_create_external_request_form_view
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_patient_create_external_request_form_view
+msgid "Create External Request"
+msgstr "Crea sol·licitud externa"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_encounter_create_external_request__create_uid
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient_create_external_request__create_uid
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__create_uid
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request_template__create_uid
+msgid "Created by"
+msgstr "Creat per"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_encounter_create_external_request__create_date
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient_create_external_request__create_date
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__create_date
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request_template__create_date
+msgid "Created on"
+msgstr "Creat el"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__serializer_current
+msgid "Current Doc"
+msgstr "Document actual"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__digest_current
+msgid "Current Hash"
+msgstr "Hash actual"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__issued_date
+msgid "Date of report's publication"
+msgstr "Data de publicació de l'informe"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_report__description
+msgid "Description"
+msgstr "Descripció"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__digest
+msgid "Digest"
+msgstr "Resum"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__digest_altered
+msgid "Digest Altered"
+msgstr "Resum alterat"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_encounter_create_external_request__display_name
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient_create_external_request__display_name
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__display_name
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request_template__display_name
+msgid "Display Name"
+msgstr "Nom a mostrar"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_encounter_create_external_request__encounter_id
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient_create_external_request__encounter_id
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__encounter_id
+msgid "Encounter"
+msgstr "Afiliació"
+
+#. module: medical_procedure_external
+#. odoo-python
+#: code:addons/medical_procedure_external/models/medical_patient.py:0
+#: model:ir.model.fields.selection,name:medical_procedure_external.selection__medical_report__model__medical_procedure_external_request
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_report_view_search
+#, python-format
+msgid "External Procedure"
+msgstr "Procediment extern"
+
+#. module: medical_procedure_external
+#: model:ir.actions.act_window,name:medical_procedure_external.medical_procedure_external_request_act_window
+#: model:ir.actions.report,name:medical_procedure_external.medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_encounter__external_request_ids
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient__external_request_ids
+#: model:ir.ui.menu,name:medical_procedure_external.medical_procedure_external_request_menu
+#: model:ir.ui.menu,name:medical_procedure_external.medical_root_request
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_form_view
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_tree_view
+msgid "External Request"
+msgstr "Sol·licitud externa"
+
+#. module: medical_procedure_external
+#: model:ir.ui.menu,name:medical_procedure_external.medical_request_configuration
+msgid "External Request Configuration"
+msgstr "Configuració de sol·licitud externa"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_encounter__external_request_count
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient__external_request_count
+msgid "External Request Count"
+msgstr "Nombre de sol·licituds externes"
+
+#. module: medical_procedure_external
+#: model:ir.actions.report,name:medical_procedure_external.medical_procedure_external_request_template_report_preview
+msgid "External Request Preview"
+msgstr "Vista prèvia de sol·licitud externa"
+
+#. module: medical_procedure_external
+#: model:ir.actions.act_window,name:medical_procedure_external.medical_procedure_external_request_template_act_window
+msgid "External Request Template"
+msgstr "Plantilla de sol·licitud externa"
+
+#. module: medical_procedure_external
+#: model:ir.ui.menu,name:medical_procedure_external.medical_request_template_menu
+msgid "External Request Templates"
+msgstr "Plantilles de sol·licitud externa"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_encounter_form_view
+msgid "External Requests"
+msgstr "Sol·licituds externes"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__fhir_state
+msgid "Fhir State"
+msgstr "Estat FHIR"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient__external_request_ids_filtered
+msgid "Filtered External Requests"
+msgstr "Sol·licituds externes filtrades"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_form_view
+msgid "Final"
+msgstr "Final"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__message_follower_ids
+msgid "Followers"
+msgstr "Seguidors"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidors (Contactes)"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Icona de Font Awesome, p. ex. fa-tasks"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_encounter_form_view
+msgid "Generate External Request"
+msgstr "Genera sol·licitud externa"
+
+#. module: medical_procedure_external
+#: model:ir.model,name:medical_procedure_external.model_medical_patient_create_external_request
+msgid "Generate report from Patient using a template"
+msgstr "Genera informe des del pacient utilitzant una plantilla"
+
+#. module: medical_procedure_external
+#: model:ir.model,name:medical_procedure_external.model_medical_encounter_create_external_request
+msgid "Generate report from encounter using a template"
+msgstr "Genera informe des de la trobada utilitzant una plantilla"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__has_message
+msgid "Has Message"
+msgstr "Té un missatge"
+
+#. module: medical_procedure_external
+#: model_terms:medical.procedure.external.request.template,composition:medical_procedure_external.medical_procedure_external_template_demo_1
+msgid "I request a blood analysis with the following parameters: Sugar"
+msgstr "Sol·licito una anàlisi de sang amb els paràmetres següents: Sucre"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_encounter_create_external_request__id
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient_create_external_request__id
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__id
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request_template__id
+msgid "ID"
+msgstr "ID"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__activity_exception_icon
+msgid "Icon"
+msgstr "Icona"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Icona que indica una activitat d'excepció."
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Si està marcat, hi ha nous missatges que requereixen la vostra atenció."
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__message_has_error
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Si està marcat, alguns missatges tenen un error d'entrega."
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__internal_identifier
+msgid "Internal Identifier"
+msgstr "Identificador intern"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__internal_identifier
+msgid "Internal identifier used to identify this record"
+msgstr "Identificador intern utilitzat per identificar aquest registre"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__is_cancellable
+msgid "Is Cancellable"
+msgstr "Es pot cancel·lar"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__message_is_follower
+msgid "Is Follower"
+msgstr "És seguidor"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_form_view
+msgid "Issue request"
+msgstr "Emet la sol·licitud"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__issued_date
+msgid "Issued Date"
+msgstr "Data d'emissió"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__issued_user_id
+msgid "Issued by User"
+msgstr "Emès per l'usuari"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_encounter_create_external_request__lang
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient_create_external_request__lang
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__lang
+msgid "Language"
+msgstr "Idioma"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_encounter_create_external_request____last_update
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient_create_external_request____last_update
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request____last_update
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request_template____last_update
+msgid "Last Modified on"
+msgstr "Última modificació el"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_encounter_create_external_request__write_uid
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient_create_external_request__write_uid
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__write_uid
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request_template__write_uid
+msgid "Last Updated by"
+msgstr "Última actualització per"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_encounter_create_external_request__write_date
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient_create_external_request__write_date
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__write_date
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request_template__write_date
+msgid "Last Updated on"
+msgstr "Última actualització el"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.procedure_external_request_base_layout
+msgid "Logo"
+msgstr "Logotip"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Adjunt principal"
+
+#. module: medical_procedure_external
+#: model:ir.model,name:medical_procedure_external.model_medical_encounter
+msgid "Medical Encounter"
+msgstr "Afiliació"
+
+#. module: medical_procedure_external
+#: model:ir.actions.act_window,name:medical_procedure_external.medical_encounter_create_procedure_external_act_window
+msgid "Medical Encounter Create External Request"
+msgstr "Afiliació - Crea sol·licitud externa"
+
+#. module: medical_procedure_external
+#: model:ir.model,name:medical_procedure_external.model_medical_patient
+msgid "Medical Patient"
+msgstr "Pacient mèdic"
+
+#. module: medical_procedure_external
+#: model:ir.actions.act_window,name:medical_procedure_external.medical_patient_create_procedure_external_act_window
+msgid "Medical Patient Create External Request"
+msgstr "Pacient mèdic - Crea sol·licitud externa"
+
+#. module: medical_procedure_external
+#: model:ir.model,name:medical_procedure_external.model_medical_report
+msgid "Medical Report"
+msgstr "Informe mèdic"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__message_has_error
+msgid "Message Delivery error"
+msgstr "Error d'entrega del missatge"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__message_ids
+msgid "Messages"
+msgstr "Missatges"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_report__model
+msgid "Model"
+msgstr "Model"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Venciment de l'activitat"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request_template__name
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__name
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_template_form_view
+msgid "Name"
+msgstr "Nom"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "Pròxim esdeveniment del calendari d'activitats"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Data límit de la següent activitat"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__activity_summary
+msgid "Next Activity Summary"
+msgstr "Resum de la següent activitat"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__activity_type_id
+msgid "Next Activity Type"
+msgstr "Tipus de la següent activitat"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__non_conformity_ids
+msgid "Non Conformity"
+msgstr "No conformitat"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__non_conformity_count
+msgid "Non Conformity Count"
+msgstr "Nombre de no conformitats"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_search_view
+msgid "Not cancelled"
+msgstr "No cancel·lat"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Nombre d'accions"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__message_has_error_counter
+msgid "Number of errors"
+msgstr "Nombre d'errors"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Nombre de missatges que requereixen una acció"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Nombre de missatges amb error d'entrega"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__occurrence_date
+msgid "Occurrence date"
+msgstr "Data d'ocurrència"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__occurrence_date
+msgid "Occurrence of the order."
+msgstr "Ocurrència de la sol·licitud."
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__digest
+msgid "Original Document Digest"
+msgstr "Resum del document original"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.procedure_external_request_base_layout
+msgid ""
+"Page:\n"
+"                    <span class=\"page\"/>\n"
+"                    /\n"
+"                    <span class=\"topage\"/>"
+msgstr "Pàgina:\n                    <span class=\"page\"/>\n                    /\n                    <span class=\"topage\"/>"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient_create_external_request__patient_id
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__patient_id
+msgid "Patient"
+msgstr "Pacient"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__patient_age
+msgid "Patient Age"
+msgstr "Edat del pacient"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__patient_name
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__patient_id
+msgid "Patient Name"
+msgstr "Nom del pacient"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__patient_origin
+msgid "Patient Origin"
+msgstr "Origen del pacient"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_patient_create_external_request__patient_id
+msgid "Patient name"
+msgstr "Nom del pacient"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__performer_id
+msgid "Performer"
+msgstr "Realitzador"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__plan_definition_id
+msgid "Plan Definition"
+msgstr "Definició del pla"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__plan_definition_action_id
+msgid "Plan Definition Action"
+msgstr "Acció de la definició del pla"
+
+#. module: medical_procedure_external
+#: model:ir.model,name:medical_procedure_external.model_medical_procedure_external_request_template
+msgid "Procedure External Template"
+msgstr "Plantilla de procediment extern"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__name
+msgid "Procedure Name"
+msgstr "Nom del procediment"
+
+#. module: medical_procedure_external
+#: model:ir.model,name:medical_procedure_external.model_medical_procedure_external_request
+msgid "Procedure external"
+msgstr "Procediment extern"
+
+#. module: medical_procedure_external
+#. odoo-javascript
+#: code:addons/medical_procedure_external/static/src/views/medical_report/medical_report_controller.esm.js:0
+#, python-format
+msgid "Request"
+msgstr "Sol·licitud"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__activity_user_id
+msgid "Responsible User"
+msgstr "Usuari responsable"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Error de lliurament SMS"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__service_id
+msgid "Service"
+msgstr "Servei"
+
+#. module: medical_procedure_external
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_form_view
+msgid "Signature"
+msgstr "Signatura"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__signature_date
+msgid "Signature Date"
+msgstr "Data de signatura"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__signature_qr
+msgid "Signature detail"
+msgstr "Detall de la signatura"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__state
+msgid "State"
+msgstr "Estat"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr "Estat basat en activitats\nEndarrerida: La data límit ja ha passat\nAvui: La data de l'activitat és avui\nPlanificada: Activitats futures."
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_encounter_create_external_request__template_id
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_patient_create_external_request__template_id
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__template_ids
+msgid "Template"
+msgstr "Plantilla"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request_template__title
+#: model_terms:ir.ui.view,arch_db:medical_procedure_external.medical_procedure_external_request_template_form_view
+msgid "Title"
+msgstr "Títol"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipus de l'activitat d'excepció en el registre."
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__vat
+msgid "VAT"
+msgstr "NIF"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,field_description:medical_procedure_external.field_medical_procedure_external_request__website_message_ids
+msgid "Website Messages"
+msgstr "Missatges del lloc web"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__website_message_ids
+msgid "Website communication history"
+msgstr "Historial de comunicacions del lloc web"
+
+#. module: medical_procedure_external
+#: model:ir.model.fields,help:medical_procedure_external.field_medical_procedure_external_request__performer_id
+msgid "Who is to perform the procedure"
+msgstr "Qui ha de realitzar el procediment"
