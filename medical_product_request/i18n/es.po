@@ -1,0 +1,1217 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* medical_product_request
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: <>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: es\n"
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request__category
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__category
+msgid ""
+"'Inpatient' includes requests for medications to be administered or consumed "
+"in an inpatient or acute care setting  'Discharge' Includes requests for "
+"medications created when the patient is being released from a facility "
+msgstr "'Hospitalización' incluye solicitudes de medicamentos para ser administrados o consumidos en un entorno de hospitalización o cuidados agudos. 'Alta' incluye solicitudes de medicamentos creadas cuando el paciente es dado de alta de un centro "
+
+#. module: medical_product_request
+#: model:ir.actions.report,print_report_name:medical_product_request.action_report_medical_product_request
+msgid ""
+"'Medical_Product_Request_' + (object.internal_identifier or\n"
+"            '')"
+msgstr "'Medical_Product_Request_' + (object.internal_identifier or\n            '')"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+msgid "<strong>Encounter:</strong>"
+msgstr "<strong>Afiliación:</strong>"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+msgid "<strong>Internal ID:</strong>"
+msgstr "<strong>ID interno:</strong>"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+msgid "<strong>Patient:</strong>"
+msgstr "<strong>Paciente:</strong>"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+msgid "<strong>Requester:</strong>"
+msgstr "<strong>Solicitante:</strong>"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+msgid "<strong>State:</strong>"
+msgstr "<strong>Estado:</strong>"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+msgid "<strong>Validation date:</strong>"
+msgstr "<strong>Fecha de validación:</strong>"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__message_needaction
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__message_needaction
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__message_needaction
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__message_needaction
+msgid "Action Needed"
+msgstr "Acción requerida"
+
+#. module: medical_product_request
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_request__state__active
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_request_order__state__active
+msgid "Active"
+msgstr "Activo"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__activity_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__activity_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__activity_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__activity_ids
+msgid "Activities"
+msgstr "Actividades"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__activity_exception_decoration
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__activity_exception_decoration
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__activity_exception_decoration
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Decoración de Actividad de Excepción"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__activity_state
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__activity_state
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__activity_state
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__activity_state
+msgid "Activity State"
+msgstr "Estado de la actividad"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__activity_type_icon
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__activity_type_icon
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__activity_type_icon
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Icono de tipo de actividad"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_tree_view
+msgid "Adm. Route"
+msgstr "Vía Adm."
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+msgid "Adm.Route"
+msgstr "Vía Adm."
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+msgid "Administrate"
+msgstr "Administrar"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_pop_up_form_view
+msgid "Administration"
+msgstr "Administración"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__administration_date
+msgid "Administration Date"
+msgstr "Fecha de administración"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__administration_route_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__administration_route_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__administration_route_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__administration_route_ids
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+msgid "Administration Route"
+msgstr "Vía de administración"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__administration_route_domain
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__administration_route_domain
+msgid "Administration Route Domain"
+msgstr "Dominio de vía de administración"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__administration_user_id
+msgid "Administration User"
+msgstr "Usuario de administración"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+msgid "Administrations"
+msgstr "Administraciones"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__amount
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_product_form_view
+msgid "Amount"
+msgstr "Cantidad"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__amount_uom_id
+msgid "Amount Uom"
+msgstr "UdM de cantidad"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__amount_uom_domain
+msgid "Amount Uom Domain"
+msgstr "Dominio UdM de cantidad"
+
+#. module: medical_product_request
+#. odoo-python
+#: code:addons/medical_product_request/models/medical_product.py:0
+#, python-format
+msgid "Amount must be positive"
+msgstr "La cantidad debe ser positiva"
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_product__amount
+msgid "Amount of drug in package"
+msgstr "Cantidad de fármaco en el envase"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__message_attachment_count
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__message_attachment_count
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__message_attachment_count
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__message_attachment_count
+msgid "Attachment Count"
+msgstr "Número de adjuntos"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__can_administrate
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__can_administrate
+msgid "Can Administrate"
+msgstr "Puede administrar"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__cancel_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__cancel_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__cancel_date
+msgid "Cancel Date"
+msgstr "Fecha de cancelación"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__cancel_user_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__cancel_user_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__cancel_user_id
+msgid "Cancel User"
+msgstr "Usuario que cancela"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+msgid "Cancellation"
+msgstr "Cancelación"
+
+#. module: medical_product_request
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_administration__state__cancelled
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_request__state__cancelled
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_request_order__state__cancelled
+msgid "Cancelled"
+msgstr "Cancelado"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__category
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__category
+msgid "Category"
+msgstr "Categoría"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_product_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_template_form_view
+msgid "Code"
+msgstr "Código"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__code_product
+msgid "Code Product"
+msgstr "Código de producto"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__code_template
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__code_template
+msgid "Code Template"
+msgstr "Código de plantilla"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__comments
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_pop_up_form_view
+msgid "Comments"
+msgstr "Comentarios"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+msgid "Complete"
+msgstr "Completar"
+
+#. module: medical_product_request
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_administration__state__completed
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_request__state__completed
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_request_order__state__completed
+msgid "Completed"
+msgstr "Completado"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_pop_up_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+msgid "Create Administration"
+msgstr "Crear administración"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_encounter_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_patient_form_view
+msgid "Create Ext. Prescription"
+msgstr "Crear receta externa"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_encounter_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_patient_form_view
+msgid "Create Int. Medical Order"
+msgstr "Crear orden médica interna"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_administration_route__create_uid
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__create_uid
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__create_uid
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__create_uid
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__create_uid
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__create_uid
+#: model:ir.model.fields,field_description:medical_product_request.field_medication_form__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_administration_route__create_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__create_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__create_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__create_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__create_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__create_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medication_form__create_date
+msgid "Created on"
+msgstr "Creado el"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_report__description
+msgid "Description"
+msgstr "Descripción"
+
+#. module: medical_product_request
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_template__product_type__device
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_pop_up_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+msgid "Device"
+msgstr "Dispositivo"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_pop_up_form_view
+msgid "Discard"
+msgstr "Descartar"
+
+#. module: medical_product_request
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_request__category__discharge
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_request_order__category__discharge
+msgid "Discharge"
+msgstr "Alta"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_administration_route__display_name
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__display_name
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__display_name
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__display_name
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__display_name
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__display_name
+#: model:ir.model.fields,field_description:medical_product_request.field_medication_form__display_name
+msgid "Display Name"
+msgstr "Nombre mostrado"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__dosage
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__dosage
+msgid "Dosage"
+msgstr "Dosificación"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_tree_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+msgid "Dose"
+msgstr "Dosis"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__dose_quantity
+msgid "Dose Quantity"
+msgstr "Cantidad de dosis"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__dose_uom_id
+msgid "Dose Uom"
+msgstr "UdM de dosis"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__dose_uom_domain
+msgid "Dose Uom Domain"
+msgstr "Dominio UdM de dosis"
+
+#. module: medical_product_request
+#. odoo-python
+#: code:addons/medical_product_request/models/medical_product_request.py:0
+#, python-format
+msgid "Dose must be positive"
+msgstr "La dosis debe ser positiva"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_template_form_view
+msgid "Dosification Units"
+msgstr "Unidades de dosificación"
+
+#. module: medical_product_request
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_request__state__draft
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_request_order__state__draft
+msgid "Draft"
+msgstr "Borrador"
+
+#. module: medical_product_request
+#: model:uom.uom,name:medical_product_request.drop_uom_uom
+msgid "Drops"
+msgstr "Gotas"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__duration
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_tree_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+msgid "Duration"
+msgstr "Duración"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__duration_uom_id
+msgid "Duration Uom"
+msgstr "UdM de duración"
+
+#. module: medical_product_request
+#. odoo-python
+#: code:addons/medical_product_request/models/medical_product_request.py:0
+#, python-format
+msgid "Duration must be positive"
+msgstr "La duración debe ser positiva"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__encounter_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__encounter_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__encounter_id
+msgid "Encounter"
+msgstr "Afiliación"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__encounter_warning
+msgid "Encounter Warning"
+msgstr "Advertencia de afiliación"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_encounter_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_patient_form_view
+msgid "Ext. Prescriptions"
+msgstr "Recetas externas"
+
+#. module: medical_product_request
+#: model:ir.actions.act_window,name:medical_product_request.external_medical_product_request_order_act_window
+#: model:ir.actions.act_window,name:medical_product_request.external_medical_product_request_order_new_act_window
+msgid "External Prescriptions"
+msgstr "Recetas externas"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_encounter__external_product_request_order_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_patient__external_product_request_order_ids
+msgid "External Product Request Order"
+msgstr "Solicitud de producto externa"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_encounter__external_product_request_order_count
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_patient__external_product_request_order_count
+msgid "External Product Request Order Count"
+msgstr "Número de solicitudes de producto externas"
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request__can_administrate
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__can_administrate
+msgid "Field depending on state used for view and security purposes"
+msgstr "Campo que depende del estado, usado para la vista y la seguridad"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__message_follower_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__message_follower_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__message_follower_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__message_follower_ids
+msgid "Followers"
+msgstr "Seguidores"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__message_partner_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__message_partner_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__message_partner_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidores (Contactos)"
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_administration__activity_type_icon
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_product__activity_type_icon
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__activity_type_icon
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_template__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Icono de Font Awesome, p. ej. fa-tasks"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__form_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__form_id
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_product_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_template_form_view
+msgid "Form"
+msgstr "Forma"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__form_name
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__form_name
+msgid "Form Name"
+msgstr "Nombre de la forma"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__has_message
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__has_message
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__has_message
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__has_message
+msgid "Has Message"
+msgstr "Tiene un mensaje"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_administration_route__id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__id
+#: model:ir.model.fields,field_description:medical_product_request.field_medication_form__id
+msgid "ID"
+msgstr "ID"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__activity_exception_icon
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__activity_exception_icon
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__activity_exception_icon
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__activity_exception_icon
+msgid "Icon"
+msgstr "Icono"
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_administration__activity_exception_icon
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_product__activity_exception_icon
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__activity_exception_icon
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_template__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Icono para indicar una actividad de excepción."
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_administration__message_needaction
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_product__message_needaction
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__message_needaction
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_template__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Si está marcada, hay nuevos mensajes que requieren su atención."
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_administration__message_has_error
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_administration__message_has_sms_error
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_product__message_has_error
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_product__message_has_sms_error
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__message_has_error
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__message_has_sms_error
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_template__message_has_error
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_template__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Si está marcada, algunos mensajes tienen error de envío."
+
+#. module: medical_product_request
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_administration__state__in_progress
+msgid "In_progress"
+msgstr "En progreso"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_product_form_view
+msgid "Ingredient"
+msgstr "Ingrediente"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__ingredients
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__ingredients
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_template_form_view
+msgid "Ingredients"
+msgstr "Ingredientes"
+
+#. module: medical_product_request
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_request__category__inpatient
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_request_order__category__inpatient
+msgid "Inpatient"
+msgstr "Hospitalización"
+
+#. module: medical_product_request
+#. odoo-python
+#: code:addons/medical_product_request/models/medical_product_request.py:0
+#, python-format
+msgid "Insert administered quantity and validate"
+msgstr "Introduzca la cantidad administrada y valide"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_encounter_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_patient_form_view
+msgid "Int. Medical Order"
+msgstr "Orden médica interna"
+
+#. module: medical_product_request
+#: model:ir.actions.act_window,name:medical_product_request.internal_medical_product_request_order_act_window
+msgid "Internal Medical Orders"
+msgstr "Órdenes médicas internas"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_encounter__internal_product_request_order_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_patient__internal_product_request_order_ids
+msgid "Internal Product Request Order"
+msgstr "Solicitud de producto interna"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_encounter__internal_product_request_order_count
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_patient__internal_product_request_order_count
+msgid "Internal Product Request Order Count"
+msgstr "Número de solicitudes de producto internas"
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_administration__internal_identifier
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request__internal_identifier
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__internal_identifier
+msgid "Internal identifier used to identify this record"
+msgstr "Identificador interno utilizado para identificar este registro"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__message_is_follower
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__message_is_follower
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__message_is_follower
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__message_is_follower
+msgid "Is Follower"
+msgstr "Es un seguidor"
+
+#. module: medical_product_request
+#. odoo-python
+#: code:addons/medical_product_request/models/medical_product_request_order.py:0
+#, python-format
+msgid "It must contain at least one prescription"
+msgstr "Debe contener al menos una receta"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_administration_route____last_update
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration____last_update
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product____last_update
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request____last_update
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order____last_update
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template____last_update
+#: model:ir.model.fields,field_description:medical_product_request.field_medication_form____last_update
+msgid "Last Modified on"
+msgstr "Última modificación el"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_administration_route__write_uid
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__write_uid
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__write_uid
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__write_uid
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__write_uid
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__write_uid
+#: model:ir.model.fields,field_description:medical_product_request.field_medication_form__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_administration_route__write_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__write_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__write_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__write_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__write_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__write_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medication_form__write_date
+msgid "Last Updated on"
+msgstr "Última actualización el"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__message_main_attachment_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__message_main_attachment_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__message_main_attachment_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Archivo adjunto principal"
+
+#. module: medical_product_request
+#: model:ir.actions.act_window,name:medical_product_request.medical_administration_route_act_window
+#: model:ir.model,name:medical_product_request.model_medical_administration_route
+#: model:ir.ui.menu,name:medical_product_request.medical_administration_route_menu
+msgid "Medical Administration Route"
+msgstr "Vía de administración médica"
+
+#. module: medical_product_request
+#: model:ir.model,name:medical_product_request.model_medical_encounter
+msgid "Medical Encounter"
+msgstr "Afiliación"
+
+#. module: medical_product_request
+#: model:ir.model,name:medical_product_request.model_medical_patient
+msgid "Medical Patient"
+msgstr "Paciente médico"
+
+#. module: medical_product_request
+#: model:ir.actions.act_window,name:medical_product_request.medical_product_product_act_window
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__medical_product_id
+#: model:ir.ui.menu,name:medical_product_request.medical_product_menu
+#: model:ir.ui.menu,name:medical_product_request.medical_product_product_menu
+msgid "Medical Product"
+msgstr "Producto médico"
+
+#. module: medical_product_request
+#: model:ir.actions.act_window,name:medical_product_request.medical_product_administration_act_window
+#: model:ir.model,name:medical_product_request.model_medical_product_administration
+msgid "Medical Product Administration"
+msgstr "Administración de producto médico"
+
+#. module: medical_product_request
+#: model:ir.model,name:medical_product_request.model_medical_product_product
+msgid "Medical Product Product"
+msgstr "Variante de producto médico"
+
+#. module: medical_product_request
+#. odoo-python
+#: code:addons/medical_product_request/models/medical_encounter.py:0
+#: code:addons/medical_product_request/models/medical_patient.py:0
+#: model:ir.actions.act_window,name:medical_product_request.medical_product_request_act_window
+#: model:ir.actions.report,name:medical_product_request.action_report_medical_product_request
+#: model:ir.model,name:medical_product_request.model_medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+#, python-format
+msgid "Medical Product Request"
+msgstr "Petición de producto médico"
+
+#. module: medical_product_request
+#: model:ir.model,name:medical_product_request.model_medical_product_request_order
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_report__model__medical_product_request_order
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_report_view_search
+msgid "Medical Product Request Order"
+msgstr "Solicitud de medicación"
+
+#. module: medical_product_request
+#: model:ir.actions.act_window,name:medical_product_request.medical_product_template_act_window
+#: model:ir.model,name:medical_product_request.model_medical_product_template
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__medical_product_template_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__medical_product_template_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__medical_product_template_id
+#: model:ir.ui.menu,name:medical_product_request.medical_product_template_menu
+msgid "Medical Product Template"
+msgstr "Plantilla de producto médico"
+
+#. module: medical_product_request
+#: model:ir.model,name:medical_product_request.model_medical_report
+msgid "Medical Report"
+msgstr "Informe médico"
+
+#. module: medical_product_request
+#. odoo-javascript
+#: code:addons/medical_product_request/static/src/views/medical_report/medical_report_controller.esm.js:0
+#: model:ir.model.fields.selection,name:medical_product_request.selection__medical_product_template__product_type__medication
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_pop_up_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+#, python-format
+msgid "Medication"
+msgstr "Medicación"
+
+#. module: medical_product_request
+#: model:ir.actions.act_window,name:medical_product_request.medication_form_act_window
+#: model:ir.model,name:medical_product_request.model_medication_form
+#: model:ir.ui.menu,name:medical_product_request.medication_form_menu
+msgid "Medication Form"
+msgstr "Forma farmacéutica"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__message_has_error
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__message_has_error
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__message_has_error
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__message_has_error
+msgid "Message Delivery error"
+msgstr "Error de envío de mensaje"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__message_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__message_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__message_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__message_ids
+msgid "Messages"
+msgstr "Mensajes"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_report__model
+msgid "Model"
+msgstr "Modelo"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__my_activity_date_deadline
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__my_activity_date_deadline
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__my_activity_date_deadline
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Fecha límite de mi actividad"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_search_view
+msgid "My Medical Orders"
+msgstr "Mis órdenes médicas"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_administration_route__name
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__name
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__name
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__name
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__name
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__name
+#: model:ir.model.fields,field_description:medical_product_request.field_medication_form__name
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_product_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_template_form_view
+msgid "Name"
+msgstr "Nombre"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__name_product
+msgid "Name Product"
+msgstr "Nombre de producto"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__name_template
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__name_template
+msgid "Name Template"
+msgstr "Nombre de plantilla"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__activity_calendar_event_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__activity_calendar_event_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__activity_calendar_event_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__activity_calendar_event_id
+msgid "Next Activity Calendar Event"
+msgstr "Siguiente evento en el calendario de actividades."
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__activity_date_deadline
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__activity_date_deadline
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__activity_date_deadline
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Fecha límite de la siguiente actividad"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__activity_summary
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__activity_summary
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__activity_summary
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__activity_summary
+msgid "Next Activity Summary"
+msgstr "Resumen de la siguiente actividad"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__activity_type_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__activity_type_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__activity_type_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__activity_type_id
+msgid "Next Activity Type"
+msgstr "Tipo de la siguiente actividad"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+msgid "Nombre"
+msgstr "Nombre"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__non_conformity_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__non_conformity_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__non_conformity_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__non_conformity_ids
+msgid "Non Conformity"
+msgstr "No conformidad"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__non_conformity_count
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__non_conformity_count
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__non_conformity_count
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__non_conformity_count
+msgid "Non Conformity Count"
+msgstr "Número de no conformidades"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_search_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_search_view
+msgid "Not Cancelled"
+msgstr "No cancelado"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__message_needaction_counter
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__message_needaction_counter
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__message_needaction_counter
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Número de acciones"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__message_has_error_counter
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__message_has_error_counter
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__message_has_error_counter
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__message_has_error_counter
+msgid "Number of errors"
+msgstr "Número de errores"
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_administration__message_needaction_counter
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_product__message_needaction_counter
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__message_needaction_counter
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_template__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Número de mensajes que requieren una acción"
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_administration__message_has_error_counter
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_product__message_has_error_counter
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__message_has_error_counter
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_template__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Número de mensajes con error de envío"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__observations
+msgid "Observations"
+msgstr "Observaciones"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__patient_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__patient_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__patient_id
+msgid "Patient"
+msgstr "Paciente"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+msgid "Posology"
+msgstr "Posología"
+
+#. module: medical_product_request
+#. odoo-python
+#: code:addons/medical_product_request/models/medical_patient.py:0
+#, python-format
+msgid "Prescription"
+msgstr "Receta"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+msgid "Prescriptions"
+msgstr "Recetas"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_patient_tree_view
+msgid "Preview"
+msgstr "Vista previa"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__product_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__product_ids
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+msgid "Product"
+msgstr "Producto"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__internal_identifier
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__product_administration_ids
+msgid "Product Administration"
+msgstr "Administración de producto"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__product_administrations_count
+msgid "Product Administrations Count"
+msgstr "Número de administraciones de producto"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__product_count
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__product_count
+msgid "Product Count"
+msgstr "Número de productos"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__product_request_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__internal_identifier
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__product_request_ids
+msgid "Product Request"
+msgstr "Petición de producto"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__internal_identifier
+msgid "Product Request Order"
+msgstr "Solicitud de producto"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__medical_product_template_ids
+msgid "Product Template"
+msgstr "Plantilla de producto"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__product_tmpl_id
+msgid "Product Tmpl"
+msgstr "Plantilla de producto"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__product_type
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__product_type
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__product_type
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__product_type
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_product_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_template_form_view
+msgid "Product Type"
+msgstr "Tipo de producto"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+msgid "Product to dispense"
+msgstr "Producto a dispensar"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_pop_up_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+msgid "Quantity"
+msgstr "Cantidad"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__quantity_administered
+msgid "Quantity Administered"
+msgstr "Cantidad administrada"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__quantity_administered_uom_id
+msgid "Quantity Administered Uom"
+msgstr "UdM de cantidad administrada"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__quantity_to_dispense
+msgid "Quantity To Dispense"
+msgstr "Cantidad a dispensar"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__quantity_uom_domain
+msgid "Quantity Uom Domain"
+msgstr "Dominio UdM de cantidad"
+
+#. module: medical_product_request
+#. odoo-python
+#: code:addons/medical_product_request/models/medical_product_administration.py:0
+#, python-format
+msgid "Quantity administrated must be positive"
+msgstr "La cantidad administrada debe ser positiva"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_tree_view
+msgid "Rate"
+msgstr "Ritmo"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__rate_quantity
+msgid "Rate Quantity"
+msgstr "Cantidad de ritmo"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__rate_uom_id
+msgid "Rate Uom"
+msgstr "UdM de ritmo"
+
+#. module: medical_product_request
+#. odoo-python
+#: code:addons/medical_product_request/models/medical_product_request.py:0
+#, python-format
+msgid "Rate must be positive"
+msgstr "El ritmo debe ser positivo"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__request_order_id
+msgid "Request Order"
+msgstr "Solicitud"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__requester_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__requester_id
+msgid "Requester"
+msgstr "Solicitante"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__activity_user_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__activity_user_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__activity_user_id
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__activity_user_id
+msgid "Responsible User"
+msgstr "Usuario responsable"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_pop_up_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+msgid "Route"
+msgstr "Vía"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__message_has_sms_error
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__message_has_sms_error
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__message_has_sms_error
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Error de envío del SMS"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__show_encounter_warning
+msgid "Show Encounter Warning"
+msgstr "Mostrar advertencia de afiliación"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__state
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__state
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__state
+msgid "State"
+msgstr "Estado"
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_administration__activity_state
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_product__activity_state
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__activity_state
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_template__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr "Estado basado en actividades\nAtrasada: La fecha límite ya ha pasado\nHoy: La fecha de la actividad es hoy\nPlanificada: Actividades futuras."
+
+#. module: medical_product_request
+#: model:uom.uom,name:medical_product_request.tablet_uom_uom
+msgid "Tablets"
+msgstr "Comprimidos"
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_administration__activity_exception_decoration
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_product__activity_exception_decoration
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__activity_exception_decoration
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_template__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipo de la actividad de excepción en el registro."
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__amount_uom_name
+msgid "Unit of Measure"
+msgstr "Unidad de medida"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
+msgid "UoM"
+msgstr "UdM"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medication_form__uom_ids
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_pop_up_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_tree_view
+msgid "Uom"
+msgstr "UdM"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_pop_up_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+msgid "Validate"
+msgstr "Validar"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+msgid "Validation"
+msgstr "Validación"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request__validation_date
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__validation_date
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+msgid "Validation Date"
+msgstr "Fecha de validación"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_administration_form_view
+msgid "Validation User"
+msgstr "Usuario de validación"
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+msgid "View Administrations"
+msgstr "Ver administraciones"
+
+#. module: medical_product_request
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_administration__website_message_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__website_message_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_request_order__website_message_ids
+#: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__website_message_ids
+msgid "Website Messages"
+msgstr "Mensajes del sitio web"
+
+#. module: medical_product_request
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_administration__website_message_ids
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_product__website_message_ids
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_request_order__website_message_ids
+#: model:ir.model.fields,help:medical_product_request.field_medical_product_template__website_message_ids
+msgid "Website communication history"
+msgstr "Historial de comunicación del sitio web"
+
+#. module: medical_product_request
+#. odoo-python
+#: code:addons/medical_product_request/models/medical_product_request.py:0
+#, python-format
+msgid ""
+"You cant not cancel a medical product request that has administrations "
+"completed"
+msgstr "No puede cancelar una solicitud de producto médico que tiene administraciones completadas"
+
+#. module: medical_product_request
+#: model:uom.uom,name:medical_product_request.ml_uom_uom
+msgid "ml"
+msgstr ""
