@@ -24,7 +24,7 @@
                 t-on-click="onClickViewAllImpressions"
             >
                 <i class="fa fa-stethoscope" />
-                <t t-esc="' View all'" />
+                View all
             </button>
         </xpath>
     </t>
@@ -52,7 +52,7 @@
                 t-on-click="onClickViewAllImpressions"
             >
                 <i class="fa fa-stethoscope" />
-                <t t-esc="' View all'" />
+                View all
             </button>
         </xpath>
     </t>

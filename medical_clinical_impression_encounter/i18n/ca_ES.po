@@ -1,0 +1,102 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* medical_clinical_impression_encounter
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-24 12:54+0000\n"
+"PO-Revision-Date: 2025-01-24 12:54+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+"Language: ca_ES\n"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.medical_clinical_impression_search_view
+msgid "Encounter"
+msgstr "Afiliació"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.medical_encounter_view_form
+msgid "Encounter Count"
+msgstr "Nombre d'afiliacions"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.medical_encounter_view_form
+msgid " Create Family History"
+msgstr " Crea Historial Familiar"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.medical_encounter_view_form
+msgid "Family History"
+msgstr "Historial Familiar"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.medical_encounter_view_form
+msgid "Impressions"
+msgstr "Cursos clínics"
+
+#. module: medical_clinical_impression_encounter
+#: model:ir.actions.act_window,name:medical_clinical_impression_encounter.create_impression_from_encounter_act_window
+msgid "Create clinical impression from encounter"
+msgstr "Crea curs clínic des d'afiliació"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.medical_encounter_view_form
+msgid "Create Impression"
+msgstr "Crea curs clínic"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.medical_encounter_view_form
+msgid "View all impressions"
+msgstr "Veure curs clínic"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.medical_encounter_view_form
+msgid "Impressions by specialty"
+msgstr "Curs clínic per especialitat"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.medical_encounter_view_form
+msgid "Last Update"
+msgstr "Última actualització"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.medical_encounter_view_form
+msgid "Patient Count"
+msgstr "Nombre de pacients"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.medical_encounter_view_form
+msgid "Get Specialty Impression"
+msgstr "Obtén curs clínic per especialitat"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.create_impression_from_encounter_form_view
+msgid "Create Clinical Impression"
+msgstr "Crea curs clínic"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.create_impression_from_encounter_form_view
+msgid "Create"
+msgstr "Crea"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.create_impression_from_encounter_form_view
+msgid "Cancel"
+msgstr "Cancel·la"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.medical_clinical_impression_simple_form_view
+msgid "Prescriptions"
+msgstr "Receptes"
+
+#. module: medical_clinical_impression_encounter
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression_encounter.report_medical_clinical_impression
+msgid "<strong>Encounter:</strong>"
+msgstr "<strong>Afiliació:</strong>"

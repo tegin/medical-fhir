@@ -1,0 +1,914 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* medical_clinical_impression
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-24 12:54+0000\n"
+"PO-Revision-Date: 2025-01-24 12:54+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+"Language: ca_ES\n"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__medical_condition_count
+msgid "# of Conditions"
+msgstr "Núm. de condicions"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_simple_form_view
+msgid "<i class=\"fas fa-users\"/>  Family History"
+msgstr "<i class=\"fas fa-users\"/> Historial Familiar"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.report_medical_clinical_impression
+msgid "<strong>Allergies:</strong>"
+msgstr "<strong>Al·lèrgies:</strong>"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.report_medical_clinical_impression
+msgid "<strong>Date:</strong>"
+msgstr "<strong>Data:</strong>"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.report_medical_clinical_impression
+msgid "<strong>Description:</strong>"
+msgstr "<strong>Descripció:</strong>"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.report_medical_clinical_impression
+msgid "<strong>Encounter:</strong>"
+msgstr "<strong>Afiliació:</strong>"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.report_medical_clinical_impression
+msgid "<strong>Findings:</strong>"
+msgstr "<strong>Troballes:</strong>"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.report_medical_clinical_impression
+msgid "<strong>Specialty:</strong>"
+msgstr "<strong>Especialitat:</strong>"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.report_medical_clinical_impression
+msgid "<strong>Summary:</strong>"
+msgstr "<strong>Resum:</strong>"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.report_medical_clinical_impression
+msgid "<strong>Validated by:</strong>"
+msgstr "<strong>Validat per:</strong>"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__message_needaction
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__message_needaction
+msgid "Action Needed"
+msgstr "Acció requerida"
+
+#. module: medical_clinical_impression
+#: model:ir.model,name:medical_clinical_impression.model_ir_actions_impression_select_record
+msgid "Action to page to the previous record from a form view button"
+msgstr "Acció per navegar al registre anterior des d'un botó de vista de formulari"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__active
+msgid "Active"
+msgstr "Actiu"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__activity_ids
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__activity_ids
+msgid "Activities"
+msgstr "Activitats"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__activity_definition_id
+msgid "Activity Definition"
+msgstr "Definició d'activitat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__activity_exception_decoration
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Decoració d'excepció d'activitat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__activity_state
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__activity_state
+msgid "Activity State"
+msgstr "Estat de l'activitat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__activity_type_icon
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Icona de tipus d'activitat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__age
+msgid "Age"
+msgstr "Edat"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_form_view
+msgid "Allergies"
+msgstr "Al·lèrgies"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__allergy_substance_ids
+msgid "Allergy Substance"
+msgstr "Substància al·lèrgena"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_simple_form_view
+msgid "Allergy Substances"
+msgstr "Al·lèrgies"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_family_member_history_view_form
+msgid "Archived"
+msgstr "Arxivat"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_simple_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_tree_view
+msgid "Are you sure you want to cancel this impression?"
+msgstr "Estàs segur que vols cancel·lar el curs clínic?"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_simple_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_tree_view
+msgid "Are you sure you want to validate this impression?"
+msgstr "Estàs segur que vols validar el curs clínic?"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__message_attachment_count
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__message_attachment_count
+msgid "Attachment Count"
+msgstr "Nombre d'adjunts"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__born_date
+msgid "Born Date"
+msgstr "Data de naixement"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.create_impression_from_encounter_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.create_impression_from_patient_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_tree_view
+msgid "Cancel"
+msgstr "Cancel·la"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_simple_form_view
+msgid "Cancel Impression"
+msgstr "Cancel·la"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__cancellation_date
+msgid "Cancellation Date"
+msgstr "Data de cancel·lació"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_search_view
+msgid "Cancelled"
+msgstr "Cancel·lat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__cancellation_user_id
+msgid "Cancelled by"
+msgstr "Cancel·lat per"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_form_view
+msgid "Clinical Impression"
+msgstr "Curs Clínic"
+
+#. module: medical_clinical_impression
+#: model:ir.actions.report,name:medical_clinical_impression.action_clinical_impression_report
+msgid "Clinical impressions report"
+msgstr "Informe de cursos clínics"
+
+#. module: medical_clinical_impression
+#: model:ir.model,name:medical_clinical_impression.model_medical_clinical_finding
+msgid "Condition/Problem/Diagnosis codes"
+msgstr "Codis de condició/problema/diagnòstic"
+
+#. module: medical_clinical_impression
+#: model:ir.model,name:medical_clinical_impression.model_medical_condition
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__condition_ids
+msgid "Conditions"
+msgstr "Condicions"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_patient__condition_ids
+msgid "Conditions Warning"
+msgstr "Avís de condicions"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__description
+msgid "Context of the impression: Why/how the assessment was performed"
+msgstr "Context del curs clínic: Per què/com es va realitzar l'avaluació"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_his_form
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_specialty_patient_tree_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_specialty_patient_kanban_view
+msgid "Count"
+msgstr "#"
+
+#. module: medical_clinical_impression
+#. odoo-javascript
+#: code:addons/medical_clinical_impression/static/src/components/impression/impression.xml:0
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.create_impression_from_encounter_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.create_impression_from_patient_form_view
+#, python-format
+msgid "Create"
+msgstr "Crea"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.create_impression_from_encounter_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.create_impression_from_patient_form_view
+msgid "Create Clinical Impression"
+msgstr "Crea curs clínic"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_finding__create_condition_from_clinical_impression
+msgid "Create Condition From Clinical Impression"
+msgstr "Crea condició des de curs clínic"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_encounter_view_form
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_his_form
+msgid "Create Family History"
+msgstr "Crea Historial Familiar"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_encounter_view_form
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_his_form
+msgid "Create Impression"
+msgstr "Crea curs clínic"
+
+#. module: medical_clinical_impression
+#: model:ir.model,name:medical_clinical_impression.model_create_impression_from_encounter
+msgid "Create Impression From Encounter"
+msgstr "Crea curs clínic des d'afiliació"
+
+#. module: medical_clinical_impression
+#: model:ir.model,name:medical_clinical_impression.model_create_impression_from_patient
+msgid "Create Impression From Patient"
+msgstr "Crea curs clínic des de pacient"
+
+#. module: medical_clinical_impression
+#: model:ir.actions.act_window,name:medical_clinical_impression.create_impression_from_encounter_act_window
+msgid "Create clinical impression from encounter"
+msgstr "Crea curs clínic des d'afiliació"
+
+#. module: medical_clinical_impression
+#: model:ir.actions.act_window,name:medical_clinical_impression.create_impression_from_patient_act_window
+msgid "Create clinical impression from patient"
+msgstr "Crea curs clínic des de pacient"
+
+#. module: medical_clinical_impression
+#. odoo-python
+#: code:addons/medical_clinical_impression/models/medical_encounter.py:0
+#: code:addons/medical_clinical_impression/models/medical_patient.py:0
+#, python-format
+msgid "Create family member history"
+msgstr "Crea historial familiar"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_encounter__create_uid
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_patient__create_uid
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__create_uid
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__create_uid
+msgid "Created by"
+msgstr "Creat per"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_encounter__create_date
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_patient__create_date
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__create_date
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__create_date
+msgid "Created on"
+msgstr "Creat el"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__current_encounter
+msgid "Current Encounter"
+msgstr "Afiliació actual"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__deceased
+msgid "Deceased"
+msgstr "Difunt"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__deceased_age
+msgid "Deceased Age"
+msgstr "Edat de defunció"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__deceased_date
+msgid "Deceased Date"
+msgstr "Data de defunció"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__description
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_simple_form_view
+msgid "Description"
+msgstr "Descripció"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_encounter__display_name
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_patient__display_name
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__display_name
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__display_name
+msgid "Display Name"
+msgstr "Nom mostrat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_encounter__encounter_id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_patient__encounter_id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__encounter_id
+msgid "Encounter"
+msgstr "Afiliació"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_encounter_view_form
+msgid "Encounter Count"
+msgstr "Nombre d'afiliacions"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_specialty__encounter_impression_count
+msgid "Encounter Impression Count"
+msgstr "Nombre de cursos clínics de l'afiliació"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_encounter__encounter_warning
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_patient__encounter_warning
+msgid "Encounter Warning"
+msgstr "Avís d'afiliació"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_encounter__family_history_ids
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_patient__family_history_ids
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_encounter_view_form
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_his_form
+msgid "Family History"
+msgstr "Historial Familiar"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_encounter__family_history_count
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_patient__family_history_count
+msgid "Family History Count"
+msgstr "Nombre d'historials familiars"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_family_member_history_view_form
+msgid "Family Member History"
+msgstr "Historial de familiar"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__family_member_name
+msgid "Family Member Name"
+msgstr "Nom del familiar"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields.selection,name:medical_clinical_impression.selection__medical_family_member_history__sex__female
+msgid "Female"
+msgstr "Dona"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__fhir_state
+msgid "Fhir State"
+msgstr "Estat Fhir"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__finding_ids
+msgid "Finding"
+msgstr "Troballa"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_form_view
+msgid "Findings"
+msgstr "Troballes"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__message_follower_ids
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__message_follower_ids
+msgid "Followers"
+msgstr "Seguidors"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__message_partner_ids
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidors (Empreses)"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__activity_type_icon
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_family_member_history__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Icona Font Awesome, per exemple fa-tasks"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_his_form
+msgid "Get Impression"
+msgstr "Obtén Curs Clínic"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_encounter_view_form
+msgid "Get Specialty Impression"
+msgstr "Obtén curs clínic per especialitat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__has_message
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__has_message
+msgid "Has Message"
+msgstr "Té missatge"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_encounter__id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_patient__id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__id
+msgid "ID"
+msgstr "ID"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__activity_exception_icon
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__activity_exception_icon
+msgid "Icon"
+msgstr "Icona"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__activity_exception_icon
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_family_member_history__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Icona per indicar una activitat d'excepció."
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__message_needaction
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_family_member_history__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Si està marcat, els missatges nous requereixen la vostra atenció."
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__message_has_error
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_family_member_history__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Si està marcat, alguns missatges tenen un error de lliurament."
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_finding__create_condition_from_clinical_impression
+msgid ""
+"If marked, when this clinical finding is added to a clinical impression,it "
+"will create automatically a condition for the corresponding patient"
+msgstr "Si està marcat, quan aquesta troballa clínica s'afegeix a un curs clínic, es crearà automàticament una condició per al pacient corresponent"
+
+#. module: medical_clinical_impression
+#. odoo-javascript
+#: code:addons/medical_clinical_impression/static/src/views/impression_specialty/impression_specialty.xml:0
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_his_form
+#, python-format
+msgid "Impression"
+msgstr "Curs Clínic"
+
+#. module: medical_clinical_impression
+#. odoo-javascript
+#: code:addons/medical_clinical_impression/static/src/views/impression_specialty/impression_specialty.xml:0
+#, python-format
+msgid "View all"
+msgstr "Veure-ho tot"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_specialty__impression_last_update
+msgid "Impression Last Update"
+msgstr "Última actualització del curs clínic"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_encounter__impression_specialty_ids
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_patient__impression_specialty_ids
+msgid "Impression Specialty"
+msgstr "Especialitat del curs clínic"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_encounter_view_form
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_form_view
+msgid "Impressions"
+msgstr "Cursos clínics"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_specialty__impressions_in_progress_count
+msgid "Impressions In Progress Count"
+msgstr "Nombre de cursos clínics en curs"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_encounter_view_form
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_his_form
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_specialty_patient_tree_view
+msgid "Impressions by specialty"
+msgstr "Curs clínic per especialitat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__internal_identifier
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__internal_identifier
+msgid "Internal Identifier"
+msgstr "Identificador intern"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__internal_identifier
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_family_member_history__internal_identifier
+msgid "Internal identifier used to identify this record"
+msgstr "Identificador intern utilitzat per identificar aquest registre"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__message_is_follower
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__message_is_follower
+msgid "Is Follower"
+msgstr "És seguidor"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_encounter____last_update
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_patient____last_update
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression____last_update
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history____last_update
+msgid "Last Modified on"
+msgstr "Última modificació el"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_encounter_view_form
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_his_form
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_specialty_patient_tree_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_specialty_patient_kanban_view
+msgid "Last Update"
+msgstr "Última actualització"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_encounter__write_uid
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_patient__write_uid
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__write_uid
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__write_uid
+msgid "Last Updated by"
+msgstr "Actualitzat per darrera vegada per"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_encounter__write_date
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_patient__write_date
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__write_date
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__write_date
+msgid "Last Updated on"
+msgstr "Actualitzat per darrera vegada el"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.report_medical_clinical_impression
+msgid "Logo"
+msgstr "Logotip"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__message_main_attachment_id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Adjunt principal"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields.selection,name:medical_clinical_impression.selection__medical_family_member_history__sex__male
+msgid "Male"
+msgstr "Home"
+
+#. module: medical_clinical_impression
+#: model:ir.actions.act_window,name:medical_clinical_impression.medical_clinical_impression_act_window
+#: model:ir.model,name:medical_clinical_impression.model_medical_clinical_impression
+msgid "Medical Clinical Impression"
+msgstr "Curs clínic mèdic"
+
+#. module: medical_clinical_impression
+#: model:ir.model,name:medical_clinical_impression.model_medical_encounter
+msgid "Medical Encounter"
+msgstr "Afiliació"
+
+#. module: medical_clinical_impression
+#: model:ir.actions.act_window,name:medical_clinical_impression.medical_family_member_history_action
+#: model:ir.model,name:medical_clinical_impression.model_medical_family_member_history
+msgid "Medical Family Member History"
+msgstr "Historial mèdic familiar"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_encounter__medical_impression_ids
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_patient__medical_impression_ids
+msgid "Medical Impression"
+msgstr "Curs clínic mèdic"
+
+#. module: medical_clinical_impression
+#: model:ir.model,name:medical_clinical_impression.model_medical_patient
+msgid "Medical Patient"
+msgstr "medical.pacients"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__message_has_error
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__message_has_error
+msgid "Message Delivery error"
+msgstr "Error de lliurament de missatge"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__message_ids
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__message_ids
+msgid "Messages"
+msgstr "Missatges"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__my_activity_date_deadline
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Data límit de la meva activitat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__name
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__name
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__name
+msgid "Name"
+msgstr "Nom"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__activity_date_deadline
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Data límit de la pròxima activitat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__activity_summary
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__activity_summary
+msgid "Next Activity Summary"
+msgstr "Resum de la pròxima activitat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__activity_type_id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__activity_type_id
+msgid "Next Activity Type"
+msgstr "Tipus de la pròxima activitat"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_search_view
+msgid "Not cancelled"
+msgstr "No cancel·lat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__note
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__note
+msgid "Note"
+msgstr "Nota"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_simple_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_family_member_history_view_form
+msgid "Notes"
+msgstr "Notes"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__message_needaction_counter
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Nombre d'accions"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__message_has_error_counter
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__message_has_error_counter
+msgid "Number of errors"
+msgstr "Nombre d'errors"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__message_needaction_counter
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_family_member_history__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Nombre de missatges que requereixen una acció"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__message_has_error_counter
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_family_member_history__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Nombre de missatges amb error de lliurament"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__occurrence_date
+msgid "Occurrence date"
+msgstr "Data d'ocurrència"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__occurrence_date
+msgid "Occurrence of the order."
+msgstr "Ocurrència de l'ordre."
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_condition__origin_clinical_impression_id
+msgid "Origin Clinical Impression"
+msgstr "Curs clínic d'origen"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields.selection,name:medical_clinical_impression.selection__medical_family_member_history__sex__other
+msgid "Other"
+msgstr "Altre"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.report_medical_clinical_impression
+msgid "Page: <span class=\"page\"/> / <span class=\"topage\"/>"
+msgstr "Pàgina: <span class=\"page\"/> / <span class=\"topage\"/>"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_encounter__patient_id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_patient__patient_id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__patient_id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__patient_id
+msgid "Patient"
+msgstr "Pacient"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_encounter_view_form
+msgid "Patient Count"
+msgstr "Nombre de pacients"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_specialty__patient_impression_count
+msgid "Patient Impression Count"
+msgstr "Nombre de cursos clínics del pacient"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__patient_id
+msgid "Patient Name"
+msgstr "Nom del pacient"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_create_impression_from_encounter__patient_id
+msgid "Patient name"
+msgstr "Nom del pacient"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__performer_id
+msgid "Performer"
+msgstr "Executor"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__plan_definition_id
+msgid "Plan Definition"
+msgstr "Definició de pla"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__plan_definition_action_id
+msgid "Plan Definition Action"
+msgstr "Acció de definició de pla"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_form_view
+msgid "Private Notes"
+msgstr "Notes privades"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__relationship
+msgid "Relationship"
+msgstr "Parentiu"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__activity_user_id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__activity_user_id
+msgid "Responsible User"
+msgstr "Usuari responsable"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__service_id
+msgid "Service"
+msgstr "Servei"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__sex
+msgid "Sex"
+msgstr "Sexe"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_encounter__show_encounter_warning
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_patient__show_encounter_warning
+msgid "Show Encounter Warning"
+msgstr "Mostra avís d'afiliació"
+
+#. module: medical_clinical_impression
+#: model:ir.model,name:medical_clinical_impression.model_medical_specialty
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_encounter__specialty_id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_create_impression_from_patient__specialty_id
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__specialty_id
+msgid "Specialty"
+msgstr "Especialitat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__state
+msgid "State"
+msgstr "Estat"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__activity_state
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_family_member_history__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr "Estat basat en activitats\n"
+"Endarrerit: La data límit ja ha passat\n"
+"Avui: La data de l'activitat és avui\n"
+"Planificat: Activitats futures."
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__summary
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_simple_form_view
+msgid "Summary"
+msgstr "Resum"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__current_encounter
+msgid ""
+"This field is only used to stand out the impressions of the current "
+"encounter in the tree view"
+msgstr "Aquest camp només s'utilitza per destacar els cursos clínics de l'afiliació actual a la vista de llista"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__activity_exception_decoration
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_family_member_history__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipus d'activitat d'excepció en el registre."
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__unable_to_obtain
+msgid "Unable To Obtain"
+msgstr "No es pot obtenir"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields.selection,name:medical_clinical_impression.selection__medical_family_member_history__sex__unknown
+msgid "Unknown"
+msgstr "Desconegut"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_tree_view
+msgid "Validate"
+msgstr "Valida"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_clinical_impression_simple_form_view
+msgid "Validate Impression"
+msgstr "Valida"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__validation_user_id
+msgid "Validated by"
+msgstr "Validat per"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__validation_date
+msgid "Validation Date"
+msgstr "Data de validació"
+
+#. module: medical_clinical_impression
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_encounter_view_form
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_form_view
+#: model_terms:ir.ui.view,arch_db:medical_clinical_impression.medical_patient_his_form
+msgid "View all impressions"
+msgstr "Veure curs clínic"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__warning_info
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_patient__warning_info
+msgid "Warning Info"
+msgstr "Informació d'avís"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_clinical_impression__website_message_ids
+#: model:ir.model.fields,field_description:medical_clinical_impression.field_medical_family_member_history__website_message_ids
+msgid "Website Messages"
+msgstr "Missatges del lloc web"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__website_message_ids
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_family_member_history__website_message_ids
+msgid "Website communication history"
+msgstr "Historial de comunicació del lloc web"
+
+#. module: medical_clinical_impression
+#: model:ir.model.fields,help:medical_clinical_impression.field_medical_clinical_impression__performer_id
+msgid "Who is to perform the procedure"
+msgstr "Qui ha de realitzar el procediment"
