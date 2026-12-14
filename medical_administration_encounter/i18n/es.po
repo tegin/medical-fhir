@@ -54,6 +54,7 @@ msgid "Display Name"
 msgstr "Nombre mostrado"
 
 #. module: medical_administration_encounter
+#: model:ir.model.fields,field_description:medical_administration_encounter.field_medical_report__encounter_id
 #: model:ir.ui.view,arch_db:medical_administration_encounter.medical_encounter_view_form
 #: model:ir.ui.view,arch_db:medical_administration_encounter.view_medical_encounter_search
 msgid "Encounter"
