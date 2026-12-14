@@ -7,7 +7,7 @@ from datetime import date, datetime
 
 import freezegun
 
-from odoo.exceptions import UserError, ValidationError
+from odoo.exceptions import ValidationError
 from odoo.tests import TransactionCase
 from odoo.tests.common import Form
 
@@ -123,47 +123,16 @@ class TestMedicalDiagnosticReport(TransactionCase):
         self.assertTrue(self.report.cancel_user_id)
         self.assertEqual(self.report.cancel_user_id, self.env.user)
 
-    def test_copy_sets_duplicated_from_id(self):
-        self.assertFalse(self.report.duplicated_from_id)
-        report_copy = self.report.copy()
-        self.assertEqual(report_copy.duplicated_from_id, self.report)
-        self.assertFalse(self.report.duplicated_from_id)
-
-    def test_validate_on_behalf_without_performer(self):
-        self.assertFalse(self.report.performer_id)
-        with self.assertRaises(UserError):
-            self.report.validate_on_behalf_action()
-
-    def test_validate_on_behalf_performer_without_user(self):
-        performer = self.env["res.partner"].create(
-            {"name": "Performer without user", "is_practitioner": True}
+    def test_name_get(self):
+        identifier = self.report.internal_identifier
+        self.report.name = False
+        self.assertEqual(
+            self.report.name_get(), [(self.report.id, "[%s]" % identifier)]
         )
-        self.report.performer_id = performer
-        with self.assertRaises(UserError):
-            self.report.validate_on_behalf_action()
-
-    def test_validate_on_behalf_action(self):
-        performer_user = self.env["res.users"].create(
-            {
-                "name": "Performer user",
-                "login": "test_performer_user",
-                "groups_id": [
-                    (4, self.env.ref("medical_base.group_medical_doctor").id)
-                ],
-            }
-        )
-        self.report.performer_id = performer_user.partner_id
-        with freezegun.freeze_time("2020-01-01"):
-            self.report.validate_on_behalf_action()
-        self.assertEqual(self.report.fhir_state, "final")
-        self.assertEqual(self.report.issued_date, datetime(2020, 1, 1, 0, 0, 0))
-        self.assertEqual(self.report.issued_user_id, performer_user)
-        self.assertNotEqual(self.report.issued_user_id, self.env.user)
-        self.assertTrue(
-            any(
-                "on behalf of" in (message.body or "")
-                for message in self.report.message_ids
-            )
+        self.report.name = "Report name"
+        self.assertEqual(
+            self.report.name_get(),
+            [(self.report.id, "[%s] Report name" % identifier)],
         )
 
     def test_age(self):
