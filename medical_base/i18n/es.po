@@ -29,7 +29,7 @@ msgid ""
 "- Delivery Address : Preferred address for all deliveries. Selected by default when you deliver an order that belongs to this company.\n"
 "- Private: Private addresses are only visible by authorized users and contain sensitive data (employee home addresses, ...).\n"
 "- Other: Other address for the company (e.g. subsidiary, ...)"
-msgstr ""
+msgstr "- Contacto: use esto para organizar los detalles de contacto de los empleados de cualquier empresa (e.g. CEO, CFO, ...).\n- Dirección de factura: la dirección preferida para todas las facturas. Se selecciona automáticamente cuando factura una orden que pertenece a esta empresa.\n- Dirección de envío: la dirección preferida para todas las entregas. Se selecciona automáticamente cuando entrega una orden que pertenece a esta empresa.\n- Privada: las direcciones privadas solo son visibles por usuarios autorizados y contienen datos sensibles (direcciones particulares de empleados, ...).\n- Otra: otra dirección de la empresa (p. ej. filial, ...)"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.res_config_settings_view_form
@@ -76,33 +76,33 @@ msgstr "<span>Otra dirección de la compañía</span>"
 msgid ""
 "<span>Preferred address for all deliveries. Selected by default when you "
 "deliver an order that belongs to this company.</span>"
-msgstr ""
+msgstr "<span>Dirección preferida para todas las entregas. Se selecciona automáticamente cuando entrega una orden que pertenece a esta empresa.</span>"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid ""
 "<span>Preferred address for all invoices. Selected by default when you "
 "invoice an order that belongs to this company.</span>"
-msgstr ""
+msgstr "<span>Dirección preferida para todas las facturas. Se selecciona automáticamente cuando factura una orden que pertenece a esta empresa.</span>"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid ""
 "<span>Private addresses are only visible by authorized users and contain "
 "sensitive data (employee home addresses, ...).</span>"
-msgstr ""
+msgstr "<span>Las direcciones privadas solo son visibles por usuarios autorizados y contienen datos sensibles (direcciones particulares de empleados, ...).</span>"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid ""
 "<span>Use this to organize the contact details of employees of a given "
 "company (e.g. CEO, CFO, ...).</span>"
-msgstr ""
+msgstr "<span>Use esto para organizar los datos de contacto de los empleados de una empresa determinada (p. ej. CEO, CFO, ...).</span>"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.patient_partner_search_form_view
 msgid "ADD"
-msgstr ""
+msgstr "AÑADIR"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_event_form
@@ -150,7 +150,7 @@ msgstr "Actividades"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_exception_decoration
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_exception_decoration
 msgid "Activity Exception Decoration"
-msgstr ""
+msgstr "Decoración de Actividad de Excepción"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_state
@@ -158,7 +158,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_state
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_state
 msgid "Activity State"
-msgstr ""
+msgstr "Estado de la actividad"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_type_icon
@@ -166,7 +166,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_type_icon
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_type_icon
 msgid "Activity Type Icon"
-msgstr ""
+msgstr "Icono de tipo de actividad"
 
 #. module: medical_base
 #. odoo-javascript
@@ -200,6 +200,11 @@ msgstr "Administración"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_his_form
+msgid "Reports"
+msgstr "Informes"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_his_form
 msgid "Administration Info"
 msgstr "Información administrativa"
 
@@ -230,31 +235,31 @@ msgstr "Número de adjuntos"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__avatar_1920
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__avatar_1920
 msgid "Avatar"
-msgstr ""
+msgstr "Avatar"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__avatar_1024
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__avatar_1024
 msgid "Avatar 1024"
-msgstr ""
+msgstr "Avatar 1024"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__avatar_128
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__avatar_128
 msgid "Avatar 128"
-msgstr ""
+msgstr "Avatar 128"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__avatar_256
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__avatar_256
 msgid "Avatar 256"
-msgstr ""
+msgstr "Avatar 256"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__avatar_512
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__avatar_512
 msgid "Avatar 512"
-msgstr ""
+msgstr "Avatar 512"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__bank_ids
@@ -325,7 +330,7 @@ msgstr "Clínico"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__color
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__color
 msgid "Color Index"
-msgstr ""
+msgstr "Índice de Colores"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__commercial_partner_id
@@ -344,7 +349,7 @@ msgstr "Compañía"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__company_registry
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__company_registry
 msgid "Company ID"
-msgstr ""
+msgstr "ID de la compañía"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__company_name
@@ -356,13 +361,13 @@ msgstr "Nombre de la compañía"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__commercial_company_name
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__commercial_company_name
 msgid "Company Name Entity"
-msgstr ""
+msgstr "Entidad del nombre de la empresa"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__company_type
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__company_type
 msgid "Company Type"
-msgstr ""
+msgstr "Tipo de compañía"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_event_form
@@ -401,23 +406,23 @@ msgstr "Contacto / Dirección"
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "Contact Name"
-msgstr ""
+msgstr "Nombre de contacto"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "Contact image"
-msgstr ""
+msgstr "Imagen de contacto"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "Contacts & Addresses"
-msgstr ""
+msgstr "Contactos y Direcciones"
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_patient__message_bounce
 #: model:ir.model.fields,help:medical_base.field_medical_patient_partner__message_bounce
 msgid "Counter of the number of bounced emails for this contact"
-msgstr ""
+msgstr "Contador del número de correos rebotados para este contacto"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__country_id
@@ -456,6 +461,7 @@ msgstr "Creado el"
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__date
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__date
+#: model:ir.model.fields,field_description:medical_base.field_medical_report__date
 msgid "Date"
 msgstr "Fecha"
 
@@ -470,9 +476,15 @@ msgid "Default FHIR entity"
 msgstr "medical.abstract"
 
 #. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_report__description
 #: model:ir.model.fields,field_description:medical_base.field_medical_role__description
 msgid "Description"
 msgstr "Descripción"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_report__user_id
+msgid "User"
+msgstr "Usuario"
 
 #. module: medical_base
 #: model:ir.ui.menu,name:medical_base.medical_root_diagnostics
@@ -495,7 +507,7 @@ msgstr "Divorciado"
 #. module: medical_base
 #: model:res.groups,name:medical_base.group_medical_doctor
 msgid "Doctor"
-msgstr ""
+msgstr "Doctor"
 
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__medical_clinical_impression__state__done
@@ -520,7 +532,7 @@ msgid ""
 "Either customer (not a user), either shared user. Indicated the current "
 "partner is a customer without access or with a limited access created for "
 "sharing data."
-msgstr ""
+msgstr "Ya sea cliente (no usuario) o usuario compartido. Indica si el contacto actual es un cliente sin acceso o con acceso limitado creado para compartir datos."
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__email
@@ -540,7 +552,7 @@ msgstr "Empleado"
 #: model:ir.model.fields,field_description:medical_base.field_res_partner__practitioner_type
 #: model:ir.model.fields,field_description:medical_base.field_res_users__practitioner_type
 msgid "Entity Type"
-msgstr ""
+msgstr "Tipo de entidad"
 
 #. module: medical_base
 #: model:ir.ui.menu,name:medical_base.medical_clinical_event
@@ -550,7 +562,7 @@ msgstr "Eventos"
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__res_partner__practitioner_type__external
 msgid "External Entity"
-msgstr ""
+msgstr "Entidad externa"
 
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__medical_patient_partner__partner_type__f
@@ -595,7 +607,7 @@ msgstr "Seguidores"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_partner_ids
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__message_partner_ids
 msgid "Followers (Partners)"
-msgstr ""
+msgstr "Seguidores (Contactos)"
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_event__activity_type_icon
@@ -603,19 +615,19 @@ msgstr ""
 #: model:ir.model.fields,help:medical_base.field_medical_patient_partner__activity_type_icon
 #: model:ir.model.fields,help:medical_base.field_medical_request__activity_type_icon
 msgid "Font awesome icon e.g. fa-tasks"
-msgstr ""
+msgstr "Icono de Font Awesome, p. ej. fa-tasks"
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_patient__email_formatted
 #: model:ir.model.fields,help:medical_base.field_medical_patient_partner__email_formatted
 msgid "Format email address \"Name <email@domain>\""
-msgstr ""
+msgstr "Dirección de correo electrónico con formato \"Nombre <email@domain>\""
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__email_formatted
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__email_formatted
 msgid "Formatted Email"
-msgstr ""
+msgstr "Correo electrónico formateado"
 
 #. module: medical_base
 #. odoo-python
@@ -634,19 +646,19 @@ msgstr "Género"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__partner_latitude
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__partner_latitude
 msgid "Geo Latitude"
-msgstr ""
+msgstr "Latitud geográfica"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__partner_longitude
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__partner_longitude
 msgid "Geo Longitude"
-msgstr ""
+msgstr "Longitud geográfica"
 
 #. module: medical_base
 #: model:ir.actions.act_window,name:medical_base.medical_patient_his_window_action
 #: model:ir.ui.menu,name:medical_base.medical_patient_his
 msgid "HIS"
-msgstr ""
+msgstr "HIS"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__has_message
@@ -654,12 +666,12 @@ msgstr ""
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__has_message
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__has_message
 msgid "Has Message"
-msgstr ""
+msgstr "Tiene un mensaje"
 
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__medical_request__priority__high
 msgid "High"
-msgstr ""
+msgstr "Alta"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__id
@@ -667,13 +679,13 @@ msgstr ""
 #: model:ir.model.fields,field_description:medical_base.field_medical_role__id
 #: model:ir.model.fields,field_description:medical_base.field_patient_partner_search__id
 msgid "ID"
-msgstr ""
+msgstr "ID"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__im_status
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__im_status
 msgid "IM Status"
-msgstr ""
+msgstr "Estado IM"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_exception_icon
@@ -681,7 +693,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_exception_icon
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_exception_icon
 msgid "Icon"
-msgstr ""
+msgstr "Icono"
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_event__activity_exception_icon
@@ -689,7 +701,7 @@ msgstr ""
 #: model:ir.model.fields,help:medical_base.field_medical_patient_partner__activity_exception_icon
 #: model:ir.model.fields,help:medical_base.field_medical_request__activity_exception_icon
 msgid "Icon to indicate an exception activity."
-msgstr ""
+msgstr "Icono para indicar una actividad de excepción."
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_event__message_needaction
@@ -697,7 +709,7 @@ msgstr ""
 #: model:ir.model.fields,help:medical_base.field_medical_patient_partner__message_needaction
 #: model:ir.model.fields,help:medical_base.field_medical_request__message_needaction
 msgid "If checked, new messages require your attention."
-msgstr ""
+msgstr "Si está marcada, hay nuevos mensajes que requieren su atención."
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_event__message_has_error
@@ -705,7 +717,7 @@ msgstr ""
 #: model:ir.model.fields,help:medical_base.field_medical_patient_partner__message_has_error
 #: model:ir.model.fields,help:medical_base.field_medical_request__message_has_error
 msgid "If checked, some messages have a delivery error."
-msgstr ""
+msgstr "Si está marcada, algunos mensajes tienen error de envío."
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_patient__is_blacklisted
@@ -713,55 +725,55 @@ msgstr ""
 msgid ""
 "If the email address is on the blacklist, the contact won't receive mass "
 "mailing anymore, from any list"
-msgstr ""
+msgstr "Si la dirección de correo electrónico está en la lista negra, el contacto ya no recibirá correos masivos de ninguna lista"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__image_1920
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__image_1920
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_kanban
 msgid "Image"
-msgstr ""
+msgstr "Imagen"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__image_1024
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__image_1024
 msgid "Image 1024"
-msgstr ""
+msgstr "Imagen 1024"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__image_128
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__image_128
 msgid "Image 128"
-msgstr ""
+msgstr "Imagen 128"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__image_256
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__image_256
 msgid "Image 256"
-msgstr ""
+msgstr "Imagen 256"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__image_512
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__image_512
 msgid "Image 512"
-msgstr ""
+msgstr "Imagen 512"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__industry_id
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__industry_id
 msgid "Industry"
-msgstr ""
+msgstr "Sector"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_event_form
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_request_form
 msgid "Inheritance"
-msgstr ""
+msgstr "Herencia"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__intent
 msgid "Intent"
-msgstr ""
+msgstr "Intención"
 
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__res_partner__practitioner_type__internal
@@ -772,6 +784,7 @@ msgstr "Entidad interna"
 #: model:ir.model.fields,field_description:medical_base.field_medical_abstract__internal_identifier
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__internal_identifier
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__internal_identifier
+#: model:ir.model.fields,field_description:medical_base.field_medical_report__internal_identifier
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__internal_identifier
 msgid "Internal Identifier"
 msgstr "Identificador interno"
@@ -782,12 +795,12 @@ msgstr "Identificador interno"
 #: model:ir.model.fields,help:medical_base.field_medical_patient__internal_identifier
 #: model:ir.model.fields,help:medical_base.field_medical_request__internal_identifier
 msgid "Internal identifier used to identify this record"
-msgstr ""
+msgstr "Identificador interno utilizado para identificar este registro"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "Internal notes..."
-msgstr ""
+msgstr "Notas internas..."
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__is_deceased
@@ -822,19 +835,19 @@ msgstr "Es Profesional Sanitario"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__is_public
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__is_public
 msgid "Is Public"
-msgstr ""
+msgstr "Es público"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__is_company
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__is_company
 msgid "Is a Company"
-msgstr ""
+msgstr "Es una compañía"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__function
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__function
 msgid "Job Position"
-msgstr ""
+msgstr "Puesto de trabajo"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__lang
@@ -877,7 +890,7 @@ msgstr "Bajo"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_main_attachment_id
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__message_main_attachment_id
 msgid "Main Attachment"
-msgstr ""
+msgstr "Archivo adjunto principal"
 
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__medical_patient__gender__male
@@ -905,7 +918,7 @@ msgstr "Sanidad"
 #. module: medical_base
 #: model:res.groups,name:medical_base.group_medical_assistance_user
 msgid "Medical Assitance User"
-msgstr ""
+msgstr "Usuario de Asistencia Médica"
 
 #. module: medical_base
 #: model:ir.model,name:medical_base.model_medical_patient
@@ -915,7 +928,7 @@ msgstr "medical.pacientes"
 #. module: medical_base
 #: model:ir.model,name:medical_base.model_medical_patient_partner
 msgid "Medical Patient Partner"
-msgstr ""
+msgstr "Contacto de paciente médico"
 
 #. module: medical_base
 #: model:res.groups,name:medical_base.group_medical_user
@@ -944,7 +957,7 @@ msgstr "Medicamentos"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_has_error
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__message_has_error
 msgid "Message Delivery error"
-msgstr ""
+msgstr "Error de envío de mensaje"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__message_ids
@@ -952,18 +965,18 @@ msgstr ""
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_ids
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__message_ids
 msgid "Messages"
-msgstr ""
+msgstr "Mensajes"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__mobile
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__mobile
 msgid "Mobile"
-msgstr ""
+msgstr "Móvil"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "Mobile:"
-msgstr ""
+msgstr "Móvil:"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__my_activity_date_deadline
@@ -971,7 +984,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__my_activity_date_deadline
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__my_activity_date_deadline
 msgid "My Activity Deadline"
-msgstr ""
+msgstr "Fecha límite de mi actividad"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__name
@@ -991,7 +1004,7 @@ msgstr "Nombre"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_date_deadline
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_date_deadline
 msgid "Next Activity Deadline"
-msgstr ""
+msgstr "Fecha límite de la siguiente actividad"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_summary
@@ -999,7 +1012,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_summary
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_summary
 msgid "Next Activity Summary"
-msgstr ""
+msgstr "Resumen de la siguiente actividad"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_type_id
@@ -1007,25 +1020,25 @@ msgstr ""
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_type_id
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_type_id
 msgid "Next Activity Type"
-msgstr ""
+msgstr "Tipo de la siguiente actividad"
 
 #. module: medical_base
 #. odoo-python
 #: code:addons/medical_base/models/medical_request.py:0
 #, python-format
 msgid "No model provided."
-msgstr ""
+msgstr "No se ha indicado ningún modelo."
 
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__medical_request__priority__normal
 msgid "Normal"
-msgstr ""
+msgstr "Normal"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__email_normalized
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__email_normalized
 msgid "Normalized Email"
-msgstr ""
+msgstr "Correo electrónico normalizado"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__comment
@@ -1039,7 +1052,7 @@ msgstr "Notas"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_needaction_counter
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__message_needaction_counter
 msgid "Number of Actions"
-msgstr ""
+msgstr "Número de acciones"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__message_has_error_counter
@@ -1047,7 +1060,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_has_error_counter
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__message_has_error_counter
 msgid "Number of errors"
-msgstr ""
+msgstr "Número de errores"
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_event__message_needaction_counter
@@ -1055,7 +1068,7 @@ msgstr ""
 #: model:ir.model.fields,help:medical_base.field_medical_patient_partner__message_needaction_counter
 #: model:ir.model.fields,help:medical_base.field_medical_request__message_needaction_counter
 msgid "Number of messages requiring action"
-msgstr ""
+msgstr "Número de mensajes que requieren una acción"
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_event__message_has_error_counter
@@ -1063,7 +1076,7 @@ msgstr ""
 #: model:ir.model.fields,help:medical_base.field_medical_patient_partner__message_has_error_counter
 #: model:ir.model.fields,help:medical_base.field_medical_request__message_has_error_counter
 msgid "Number of messages with delivery error"
-msgstr ""
+msgstr "Número de mensajes con error de envío"
 
 #. module: medical_base
 #: model:res.groups,name:medical_base.group_medical_nurse
@@ -1093,7 +1106,7 @@ msgstr "Fecha de ocurrencia"
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_event__occurrence_date
 msgid "Occurrence of the order."
-msgstr ""
+msgstr "Ocurrencia de la solicitud."
 
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__medical_request__intent__option
@@ -1124,7 +1137,7 @@ msgstr "Otro"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__parent_name
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__parent_name
 msgid "Parent name"
-msgstr ""
+msgstr "Nombre principal"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__partner_id
@@ -1137,19 +1150,19 @@ msgstr "Contacto"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__partner_type
 #: model:ir.model.fields,field_description:medical_base.field_patient_partner_search__partner_type
 msgid "Partner Type"
-msgstr ""
+msgstr "Tipo de contacto"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__same_company_registry_partner_id
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__same_company_registry_partner_id
 msgid "Partner with same Company Registry"
-msgstr ""
+msgstr "Contacto con el mismo Registro de Empresa"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__same_vat_partner_id
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__same_vat_partner_id
 msgid "Partner with same Tax ID"
-msgstr ""
+msgstr "Contacto con el mismo NIF"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__patient_id
@@ -1162,19 +1175,19 @@ msgstr "Paciente"
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__patient_age
 msgid "Patient Age"
-msgstr ""
+msgstr "Edad del paciente"
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_event__patient_id
 #: model:ir.model.fields,help:medical_base.field_medical_request__patient_id
 msgid "Patient Name"
-msgstr ""
+msgstr "Nombre del paciente"
 
 #. module: medical_base
 #: model:ir.actions.act_window,name:medical_base.patient_partner_search_act_window
 #: model_terms:ir.ui.view,arch_db:medical_base.patient_partner_search_form_view
 msgid "Patient Partner Search"
-msgstr ""
+msgstr "Búsqueda de contacto de paciente"
 
 #. module: medical_base
 #. odoo-python
@@ -1182,12 +1195,12 @@ msgstr ""
 #: code:addons/medical_base/models/medical_request.py:0
 #, python-format
 msgid "Patient must be consistent"
-msgstr ""
+msgstr "El paciente debe ser consistente"
 
 #. module: medical_base
 #: model:ir.model,name:medical_base.model_patient_partner_search
 msgid "Patient search"
-msgstr ""
+msgstr "Búsqueda de paciente"
 
 #. module: medical_base
 #: model:ir.actions.act_window,name:medical_base.medical_patient_window_action
@@ -1204,7 +1217,7 @@ msgstr "Realizador"
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_request__order_by_id
 msgid "Person who has initiated the order."
-msgstr ""
+msgstr "Persona que ha iniciado la solicitud."
 
 #. module: medical_base
 #: model:res.groups,name:medical_base.group_medical_pharmacy
@@ -1215,17 +1228,17 @@ msgstr "Farmacia"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__phone
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__phone
 msgid "Phone"
-msgstr ""
+msgstr "Teléfono"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "Phone:"
-msgstr ""
+msgstr "Teléfono:"
 
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__medical_request__intent__plan
 msgid "Plan"
-msgstr ""
+msgstr "Plan"
 
 #. module: medical_base
 #: model:ir.model,name:medical_base.model_medical_role
@@ -1246,12 +1259,12 @@ msgstr "Profesionales"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__property_product_pricelist
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__property_product_pricelist
 msgid "Pricelist"
-msgstr ""
+msgstr "Tarifa"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__priority
 msgid "Priority"
-msgstr ""
+msgstr "Prioridad"
 
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__medical_request__intent__proposal
@@ -1274,24 +1287,24 @@ msgstr "Recepción"
 #: code:addons/medical_base/models/medical_request.py:0
 #, python-format
 msgid "Recursion loop found"
-msgstr ""
+msgstr "Bucle de recursión encontrado"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__ref
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__ref
 msgid "Reference"
-msgstr ""
+msgstr "Referencia"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__parent_id
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__parent_id
 msgid "Related Company"
-msgstr ""
+msgstr "Compañía relacionada"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__partner_ids
 msgid "Related Partners"
-msgstr ""
+msgstr "Contactos relacionados"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__patient_ids
@@ -1299,7 +1312,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:medical_base.field_res_partner__patient_ids
 #: model:ir.model.fields,field_description:medical_base.field_res_users__patient_ids
 msgid "Related Patients"
-msgstr ""
+msgstr "Pacientes relacionados"
 
 #. module: medical_base
 #: model:ir.ui.menu,name:medical_base.medical_clinical_request
@@ -1317,25 +1330,25 @@ msgstr "Responsable"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_user_id
 #: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_user_id
 msgid "Responsible User"
-msgstr ""
+msgstr "Usuario responsable"
 
 #. module: medical_base
 #: model:ir.actions.act_window,name:medical_base.medical_role_action
 #: model:ir.ui.menu,name:medical_base.medical_role_menu
 msgid "Roles"
-msgstr ""
+msgstr "Roles"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__user_id
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__user_id
 msgid "Salesperson"
-msgstr ""
+msgstr "Comercial"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__self
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__self
 msgid "Self"
-msgstr ""
+msgstr "Sí mismo"
 
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__medical_patient__marital_status__l
@@ -1369,37 +1382,37 @@ msgstr "Ajustes"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__partner_share
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__partner_share
 msgid "Share Partner"
-msgstr ""
+msgstr "Compartir Contacto"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__signup_expiration
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__signup_expiration
 msgid "Signup Expiration"
-msgstr ""
+msgstr "Caducidad del registro"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__signup_token
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__signup_token
 msgid "Signup Token"
-msgstr ""
+msgstr "Token de registro"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__signup_type
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__signup_type
 msgid "Signup Token Type"
-msgstr ""
+msgstr "Tipo de token de registro"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__signup_valid
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__signup_valid
 msgid "Signup Token is Valid"
-msgstr ""
+msgstr "El token de registro es válido"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__signup_url
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__signup_url
 msgid "Signup URL"
-msgstr ""
+msgstr "URL de registro"
 
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__medical_patient__marital_status__s
@@ -1409,7 +1422,7 @@ msgstr "Soltero"
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_request__order_date
 msgid "Start of the order."
-msgstr ""
+msgstr "Inicio de la solicitud."
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_event__state
@@ -1430,35 +1443,35 @@ msgid ""
 "Overdue: Due date is already passed\n"
 "Today: Activity date is today\n"
 "Planned: Future activities."
-msgstr ""
+msgstr "Estado basado en actividades\nAtrasada: La fecha límite ya ha pasado\nHoy: La fecha de la actividad es hoy\nPlanificada: Actividades futuras."
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__street
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__street
 msgid "Street"
-msgstr ""
+msgstr "Calle"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "Street 2..."
-msgstr ""
+msgstr "Calle 2..."
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "Street..."
-msgstr ""
+msgstr "Calle..."
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__street2
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__street2
 msgid "Street2"
-msgstr ""
+msgstr "Calle2"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_event_form
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_request_form
 msgid "Suspend"
-msgstr ""
+msgstr "Suspender"
 
 #. module: medical_base
 #: model:res.groups,name:medical_base.group_medical_admin
@@ -1469,18 +1482,18 @@ msgstr "Administrador del sistema"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__category_id
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__category_id
 msgid "Tags"
-msgstr ""
+msgstr "Etiquetas"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "Tags..."
-msgstr ""
+msgstr "Etiquetas..."
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__vat
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__vat
 msgid "Tax ID"
-msgstr ""
+msgstr "NIF"
 
 #. module: medical_base
 #: model:res.groups,name:medical_base.group_medical_technician
@@ -1503,7 +1516,7 @@ msgstr "Terminologías"
 msgid ""
 "The ISO country code in two chars. \n"
 "You can use this field for quick search."
-msgstr ""
+msgstr "EL código ISO del país en dos caracteres.\nPuede utilizar este campo para la búsqueda rápida."
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_patient__vat
@@ -1512,13 +1525,13 @@ msgid ""
 "The Tax Identification Number. Values here will be validated based on the "
 "country format. You can use '/' to indicate that the partner is not subject "
 "to tax."
-msgstr ""
+msgstr "El número de identificación fiscal. Los valores establecidos aquí se validarán según el formato del país. Puede utilizar \"/\" para indicar que el contacto no está sujeto a impuestos."
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_patient__user_id
 #: model:ir.model.fields,help:medical_base.field_medical_patient_partner__user_id
 msgid "The internal user in charge of this contact."
-msgstr ""
+msgstr "El usuario interno a cargo de este contacto."
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_patient__company_registry
@@ -1526,7 +1539,7 @@ msgstr ""
 msgid ""
 "The registry number of the company. Use it if it is different from the Tax "
 "ID. It must be unique across all partners of a same country"
-msgstr ""
+msgstr "El número registrado de la empresa. Úselo si es diferente al NIF. Debe ser único para todos los contactos del mismo país"
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_patient__email_normalized
@@ -1534,12 +1547,12 @@ msgstr ""
 msgid ""
 "This field is used to search on email address as the primary email field can"
 " contain more than strictly an email address."
-msgstr ""
+msgstr "Este campo se utiliza para buscar por dirección de correo electrónico, ya que el campo de correo principal puede contener más que una simple dirección de correo."
 
 #. module: medical_base
 #: model:ir.model.constraint,message:medical_base.constraint_medical_patient_partner_partner_uniq
 msgid "This partner is already added!"
-msgstr ""
+msgstr "¡Este contacto ya ha sido añadido!"
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_patient__property_product_pricelist
@@ -1547,7 +1560,7 @@ msgstr ""
 msgid ""
 "This pricelist will be used, instead of the default one, for sales to the "
 "current partner"
-msgstr ""
+msgstr "Esta tarifa se utilizará, en lugar de la predeterminada, para las ventas al contacto actual"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__tz
@@ -1559,7 +1572,7 @@ msgstr "Zona horaria"
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__tz_offset
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__tz_offset
 msgid "Timezone offset"
-msgstr ""
+msgstr "Compensación de zona horaria"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__title
@@ -1572,13 +1585,13 @@ msgstr "Título"
 #: code:addons/medical_base/models/medical_request.py:0
 #, python-format
 msgid "Too many recursion"
-msgstr ""
+msgstr "Demasiada recursión"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__translated_display_name
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__translated_display_name
 msgid "Translated Display Name"
-msgstr ""
+msgstr "Nombre de visualización traducido"
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_event__activity_exception_decoration
@@ -1586,30 +1599,30 @@ msgstr ""
 #: model:ir.model.fields,help:medical_base.field_medical_patient_partner__activity_exception_decoration
 #: model:ir.model.fields,help:medical_base.field_medical_request__activity_exception_decoration
 msgid "Type of the exception activity on record."
-msgstr ""
+msgstr "Tipo de la actividad de excepción en el registro."
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "Unlink Partner"
-msgstr ""
+msgstr "Desvincular Contacto"
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_patient__barcode
 #: model:ir.model.fields,help:medical_base.field_medical_patient_partner__barcode
 msgid "Use a barcode to identify this contact."
-msgstr ""
+msgstr "Use el código de barras para identificar este contacto."
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__user_ids
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__user_ids
 msgid "Users"
-msgstr ""
+msgstr "Usuarios"
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__website
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__website
 msgid "Website Link"
-msgstr ""
+msgstr "Enlace del sitio web"
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_patient__tz
@@ -1618,23 +1631,23 @@ msgid ""
 "When printing documents and exporting/importing data, time values are computed according to this timezone.\n"
 "If the timezone is not set, UTC (Coordinated Universal Time) is used.\n"
 "Anywhere else, time values are computed according to the time offset of your web client."
-msgstr ""
+msgstr "Al imprimir documentos y exportar e importar datos, los valores de fechas y horas se calculan con base en esta zona horaria.\nSi no se ha fijado una zona horaria, se usa UTC (Tiempo Universal Coordinado).\nEn cualquier otro lado, los valores se calculan de acuerdo al desfase de su navegador."
 
 #. module: medical_base
 #: model:ir.model.fields,help:medical_base.field_medical_event__performer_id
 #: model:ir.model.fields,help:medical_base.field_medical_request__performer_id
 msgid "Who is to perform the procedure"
-msgstr ""
+msgstr "Quién debe realizar el procedimiento"
 
 #. module: medical_base
 #: model:ir.model.fields.selection,name:medical_base.selection__medical_patient__marital_status__w
 msgid "Widowed"
-msgstr ""
+msgstr "Viudo/a"
 
 #. module: medical_base
 #: model:ir.ui.menu,name:medical_base.medical_root_workflow
 msgid "Workflow"
-msgstr ""
+msgstr "Proceso"
 
 #. module: medical_base
 #. odoo-python
@@ -1643,45 +1656,55 @@ msgstr ""
 #, python-format
 msgid ""
 "You are not allowed to %(mode)s medical Contacts (res.partner) records."
-msgstr ""
+msgstr "No tiene permiso para %(mode)s registros médicos de Contactos (res.partner)."
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "ZIP"
-msgstr ""
+msgstr "C.P."
 
 #. module: medical_base
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient__zip
 #: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__zip
 msgid "Zip"
-msgstr ""
+msgstr "C.P."
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_kanban
 msgid "company_image"
-msgstr ""
+msgstr "imagen de la empresa"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_kanban
 msgid "default_image"
-msgstr ""
+msgstr "imagen por defecto"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "e.g. BE0477472701"
-msgstr ""
+msgstr "p. ej., ESA00000000"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "e.g. Mr."
-msgstr ""
+msgstr "p. ej. Sr."
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "e.g. Sales Director"
-msgstr ""
+msgstr "p. ej. Director de Ventas"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
 msgid "e.g. www.odoo.com"
-msgstr ""
+msgstr "p. ej. www.odoo.com"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_report_view_search
+msgid "Not Cancelled"
+msgstr "No cancelado"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_report_view_search
+msgid "Cancelled"
+msgstr "Cancelado"

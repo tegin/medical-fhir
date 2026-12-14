@@ -1,0 +1,1709 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* medical_base
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 16.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-24 12:53+0000\n"
+"PO-Revision-Date: 2025-01-24 12:53+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+"Language: ca_ES\n"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "(edit)"
+msgstr "(edita)"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__type
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__type
+msgid ""
+"- Contact: Use this to organize the contact details of employees of a given company (e.g. CEO, CFO, ...).\n"
+"- Invoice Address : Preferred address for all invoices. Selected by default when you invoice an order that belongs to this company.\n"
+"- Delivery Address : Preferred address for all deliveries. Selected by default when you deliver an order that belongs to this company.\n"
+"- Private: Private addresses are only visible by authorized users and contain sensitive data (employee home addresses, ...).\n"
+"- Other: Other address for the company (e.g. subsidiary, ...)"
+msgstr "- Contacte: utilitzeu-ho per organitzar les dades de contacte dels empleats d'una empresa determinada (per exemple, CEO, CFO, ...).\n- Adreça de factura: adreça preferida per a totes les factures. Seleccionat per defecte quan es factura una comanda que pertany a aquesta empresa.\n- Adreça de lliurament: Adreça preferida per a tots els lliuraments. Seleccionat per defecte quan entreu una comanda que pertany a aquesta empresa.\n- Privada: les adreces privades només són visibles per usuaris autoritzats i contenen dades sensibles (adreces particulars d'empleats, ...).\n- Altra: una altra adreça de l'empresa (p. ex. filial, ...)"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.res_config_settings_view_form
+msgid "<i class=\"fa fa-book\" aria-hidden=\"true\"/> Terminologies"
+msgstr "<i class=\"fa fa-book\" aria-hidden=\"true\"/> Terminologies"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.res_config_settings_view_form
+msgid "<i class=\"fa fa-flask\" aria-hidden=\"true\"/> Medication"
+msgstr "<i class=\"fa fa-flask\" aria-hidden=\"true\"/> Medicació"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.res_config_settings_view_form
+msgid "<i class=\"fa fa-heartbeat\" aria-hidden=\"true\"/> Diagnostics"
+msgstr "<i class=\"fa fa-heartbeat\" aria-hidden=\"true\"/> Diagnòstics"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.res_config_settings_view_form
+msgid "<i class=\"fa fa-sitemap\" aria-hidden=\"true\"/> Workflow"
+msgstr "<i class=\"fa fa-sitemap\" aria-hidden=\"true\"/> Flux de treball"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.res_config_settings_view_form
+msgid "<i class=\"fa fa-stethoscope\" aria-hidden=\"true\"/> Clinical"
+msgstr "<i class=\"fa fa-stethoscope\" aria-hidden=\"true\"/> Clínic"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.res_config_settings_view_form
+msgid "<i class=\"fa fa-usd\" aria-hidden=\"true\"/> Financial"
+msgstr "<i class=\"fa fa-usd\" aria-hidden=\"true\"/> Financer"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.res_config_settings_view_form
+msgid "<i class=\"fa fa-user-md\" aria-hidden=\"true\"/> Administration"
+msgstr "<i class=\"fa fa-user-md\" aria-hidden=\"true\"/> Administració"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "<span>Other address for the company (e.g. subsidiary, ...)</span>"
+msgstr "<span>Una altra adreça de l'empresa (p. ex. filial, ...)</span>"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid ""
+"<span>Preferred address for all deliveries. Selected by default when you "
+"deliver an order that belongs to this company.</span>"
+msgstr "<span>Adreça preferida per a tots els lliuraments. Se selecciona automàticament quan lliureu una comanda que pertany a aquesta empresa.</span>"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid ""
+"<span>Preferred address for all invoices. Selected by default when you "
+"invoice an order that belongs to this company.</span>"
+msgstr "<span>Adreça preferida per a totes les factures. Se selecciona automàticament quan factureu una comanda que pertany a aquesta empresa.</span>"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid ""
+"<span>Private addresses are only visible by authorized users and contain "
+"sensitive data (employee home addresses, ...).</span>"
+msgstr "<span>Les adreces privades només són visibles per usuaris autoritzats i contenen dades sensibles (adreces particulars d'empleats, ...).</span>"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid ""
+"<span>Use this to organize the contact details of employees of a given "
+"company (e.g. CEO, CFO, ...).</span>"
+msgstr "<span>Utilitzeu-ho per organitzar les dades de contacte dels empleats d'una empresa determinada (p. ex. CEO, CFO, ...).</span>"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.patient_partner_search_form_view
+msgid "ADD"
+msgstr "AFEGIR"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_event_form
+msgid "Abort"
+msgstr "Avorta"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__message_needaction
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__message_needaction
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_needaction
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__message_needaction
+msgid "Action Needed"
+msgstr "Acció necessària"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_event_form
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_request_form
+msgid "Activate"
+msgstr "Activa"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__active
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__active
+#: model:ir.model.fields,field_description:medical_base.field_medical_role__active
+msgid "Active"
+msgstr "Actiu"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__active_lang_count
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__active_lang_count
+msgid "Active Lang Count"
+msgstr "Nombre d'idiomes actius"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__activity_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_ids
+msgid "Activities"
+msgstr "Activitats"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_exception_decoration
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__activity_exception_decoration
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_exception_decoration
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Decoració de l'activitat d'excepció"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_state
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__activity_state
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_state
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_state
+msgid "Activity State"
+msgstr "Estat de l'activitat"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_type_icon
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__activity_type_icon
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_type_icon
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Icona de tipus d'activitat"
+
+#. module: medical_base
+#. odoo-javascript
+#: code:addons/medical_base/static/src/components/one2many_patient/one2many_patient.esm.js:0
+#, python-format
+msgid "Add Existing Partner"
+msgstr "Afegeix contacte existent"
+
+#. module: medical_base
+#. odoo-javascript
+#: code:addons/medical_base/static/src/components/one2many_patient/one2many_patient.xml:0
+#, python-format
+msgid "Add Existing record"
+msgstr "Afegeix registre existent"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Address"
+msgstr "Adreça"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__type
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__type
+msgid "Address Type"
+msgstr "Tipus d'adreça"
+
+#. module: medical_base
+#: model:ir.ui.menu,name:medical_base.medical_root_administration
+msgid "Administration"
+msgstr "Administració"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_his_form
+msgid "Reports"
+msgstr "Informes"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_his_form
+msgid "Administration Info"
+msgstr "Informació administrativa"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Administration data"
+msgstr "Dades administratives"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__lang
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__lang
+msgid ""
+"All the emails and documents sent to this contact will be translated in this"
+" language."
+msgstr "Tots els correus i documents enviats a aquest contacte es traduiran a aquest idioma."
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__message_attachment_count
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__message_attachment_count
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_attachment_count
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__message_attachment_count
+msgid "Attachment Count"
+msgstr "Nombre d'adjunts"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__avatar_1920
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__avatar_1920
+msgid "Avatar"
+msgstr "Avatar"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__avatar_1024
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__avatar_1024
+msgid "Avatar 1024"
+msgstr "Avatar 1024"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__avatar_128
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__avatar_128
+msgid "Avatar 128"
+msgstr "Avatar 128"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__avatar_256
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__avatar_256
+msgid "Avatar 256"
+msgstr "Avatar 256"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__avatar_512
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__avatar_512
+msgid "Avatar 512"
+msgstr "Avatar 512"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__bank_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__bank_ids
+msgid "Banks"
+msgstr "Bancs"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__barcode
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__barcode
+msgid "Barcode"
+msgstr "Codi de barres"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__birth_date
+msgid "Birth date"
+msgstr "Data de naixement"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__is_blacklisted
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__is_blacklisted
+msgid "Blacklist"
+msgstr "Llista negra"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__message_bounce
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_bounce
+msgid "Bounce"
+msgstr "Rebotat"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_request_form
+#: model_terms:ir.ui.view,arch_db:medical_base.patient_partner_search_form_view
+msgid "Cancel"
+msgstr "Cancel·la"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__channel_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__channel_ids
+msgid "Channels"
+msgstr "Canals"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__is_company
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__is_company
+msgid "Check if the contact is a company, otherwise it is a person"
+msgstr "Marqueu si el contacte és una empresa; en cas contrari, és una persona"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__employee
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__employee
+msgid "Check this box if this contact is an Employee."
+msgstr "Marqueu aquesta casella si aquest contacte és un empleat."
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__city
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__city
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "City"
+msgstr "Ciutat"
+
+#. module: medical_base
+#: model:ir.ui.menu,name:medical_base.medical_root_clinical
+msgid "Clinical"
+msgstr "Clínic"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__color
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__color
+msgid "Color Index"
+msgstr "Índex de color"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__commercial_partner_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__commercial_partner_id
+msgid "Commercial Entity"
+msgstr "Entitat comercial"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__company_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__company_id
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Company"
+msgstr "Empresa"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__company_registry
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__company_registry
+msgid "Company ID"
+msgstr "ID de l'empresa"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__company_name
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__company_name
+msgid "Company Name"
+msgstr "Nom de l'empresa"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__commercial_company_name
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__commercial_company_name
+msgid "Company Name Entity"
+msgstr "Entitat del nom de la companyia"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__company_type
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__company_type
+msgid "Company Type"
+msgstr "Tipus d'empresa"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_event_form
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_request_form
+msgid "Complete"
+msgstr "Completa"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__contact_address
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__contact_address
+msgid "Complete Address"
+msgstr "Adreça completa"
+
+#. module: medical_base
+#: model:ir.ui.menu,name:medical_base.medical_root_configuration
+msgid "Configuration"
+msgstr "Configuració"
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_configurator
+msgid "Configurator"
+msgstr "Configurador"
+
+#. module: medical_base
+#: model:ir.model,name:medical_base.model_res_partner
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__child_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__child_ids
+msgid "Contact"
+msgstr "Contacte"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Contact / Address"
+msgstr "Contacte / Adreça"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Contact Name"
+msgstr "Nom de contacte"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Contact image"
+msgstr "Imatge de contacte"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Contacts & Addresses"
+msgstr "Contactes i adreces"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__message_bounce
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__message_bounce
+msgid "Counter of the number of bounced emails for this contact"
+msgstr "Comptador del nombre de correus rebotats per a aquest contacte"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__country_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__country_id
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Country"
+msgstr "País"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__country_code
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__country_code
+msgid "Country Code"
+msgstr "Codi de país"
+
+#. module: medical_base
+#: model:ir.ui.menu,name:medical_base.medical_financial_coverage
+msgid "Coverages"
+msgstr "Cobertures"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__create_uid
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__create_uid
+#: model:ir.model.fields,field_description:medical_base.field_medical_role__create_uid
+#: model:ir.model.fields,field_description:medical_base.field_patient_partner_search__create_uid
+msgid "Created by"
+msgstr "Creat per"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__create_date
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__create_date
+#: model:ir.model.fields,field_description:medical_base.field_medical_role__create_date
+#: model:ir.model.fields,field_description:medical_base.field_patient_partner_search__create_date
+msgid "Created on"
+msgstr "Creat el"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__date
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__date
+#: model:ir.model.fields,field_description:medical_base.field_medical_report__date
+msgid "Date"
+msgstr "Data"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__deceased_date
+msgid "Deceased date"
+msgstr "Data de defunció"
+
+#. module: medical_base
+#: model:ir.model,name:medical_base.model_medical_abstract
+msgid "Default FHIR entity"
+msgstr "medical.abstract"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_report__description
+#: model:ir.model.fields,field_description:medical_base.field_medical_role__description
+msgid "Description"
+msgstr "Descripció"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_report__user_id
+msgid "User"
+msgstr "Usuari"
+
+#. module: medical_base
+#: model:ir.ui.menu,name:medical_base.medical_root_diagnostics
+msgid "Diagnostics"
+msgstr "Diagnòstics"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__display_name
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__display_name
+#: model:ir.model.fields,field_description:medical_base.field_medical_role__display_name
+#: model:ir.model.fields,field_description:medical_base.field_patient_partner_search__display_name
+msgid "Display Name"
+msgstr "Nom a mostrar"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_patient__marital_status__d
+msgid "Divorced"
+msgstr "Divorciat"
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_doctor
+msgid "Doctor"
+msgstr "Metge"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_clinical_impression__state__done
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_diagnostic_report__state__done
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_event__state__done
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_request__state__done
+msgid "Done"
+msgstr "Fet"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_clinical_impression__state__draft
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_diagnostic_report__state__draft
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_event__state__draft
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_request__state__draft
+msgid "Draft"
+msgstr "Esborrany"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__partner_share
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__partner_share
+msgid ""
+"Either customer (not a user), either shared user. Indicated the current "
+"partner is a customer without access or with a limited access created for "
+"sharing data."
+msgstr "O client (no usuari), o usuari compartit. S'indica que el contacte actual és un client sense accés o amb un accés limitat creat per compartir dades."
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__email
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__email
+msgid "Email"
+msgstr "Correu electrònic"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__employee
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__employee
+msgid "Employee"
+msgstr "Empleat"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__practitioner_type
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__practitioner_type
+#: model:ir.model.fields,field_description:medical_base.field_res_partner__practitioner_type
+#: model:ir.model.fields,field_description:medical_base.field_res_users__practitioner_type
+msgid "Entity Type"
+msgstr "Tipus d'entitat"
+
+#. module: medical_base
+#: model:ir.ui.menu,name:medical_base.medical_clinical_event
+msgid "Events"
+msgstr "Esdeveniments"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__res_partner__practitioner_type__external
+msgid "External Entity"
+msgstr "Entitat externa"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_patient_partner__partner_type__f
+msgid "Family"
+msgstr "Família"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_patient__gender__female
+msgid "Female"
+msgstr "Femení"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__fhir_state
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__fhir_state
+msgid "Fhir State"
+msgstr "Estat FHIR"
+
+#. module: medical_base
+#. odoo-python
+#: code:addons/medical_base/models/medical_request.py:0
+#, python-format
+msgid "Field name is not defined"
+msgstr "El nom del camp no està definit"
+
+#. module: medical_base
+#: model:ir.ui.menu,name:medical_base.medical_root_financial
+#: model:res.groups,name:medical_base.group_medical_financial
+msgid "Financial"
+msgstr "Financer"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__message_follower_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__message_follower_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_follower_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__message_follower_ids
+msgid "Followers"
+msgstr "Seguidors"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__message_partner_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__message_partner_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_partner_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidors (Contactes)"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_event__activity_type_icon
+#: model:ir.model.fields,help:medical_base.field_medical_patient__activity_type_icon
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__activity_type_icon
+#: model:ir.model.fields,help:medical_base.field_medical_request__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Icona de Font Awesome, p. ex. fa-tasks"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__email_formatted
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__email_formatted
+msgid "Format email address \"Name <email@domain>\""
+msgstr "Adreça e-mail formatada \"Nom <email@domain>\""
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__email_formatted
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__email_formatted
+msgid "Formatted Email"
+msgstr "E-mail formatat"
+
+#. module: medical_base
+#. odoo-python
+#: code:addons/medical_base/models/medical_abstract.py:0
+#: code:addons/medical_base/models/medical_request.py:0
+#, python-format
+msgid "Function is not defined"
+msgstr "La funció no està definida"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__gender
+msgid "Gender"
+msgstr "Gènere"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__partner_latitude
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__partner_latitude
+msgid "Geo Latitude"
+msgstr "Geo latitud"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__partner_longitude
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__partner_longitude
+msgid "Geo Longitude"
+msgstr "Longitud Geo"
+
+#. module: medical_base
+#: model:ir.actions.act_window,name:medical_base.medical_patient_his_window_action
+#: model:ir.ui.menu,name:medical_base.medical_patient_his
+msgid "HIS"
+msgstr "HIS"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__has_message
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__has_message
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__has_message
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__has_message
+msgid "Has Message"
+msgstr "Té un missatge"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_request__priority__high
+msgid "High"
+msgstr "Alta"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__id
+#: model:ir.model.fields,field_description:medical_base.field_medical_role__id
+#: model:ir.model.fields,field_description:medical_base.field_patient_partner_search__id
+msgid "ID"
+msgstr "ID"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__im_status
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__im_status
+msgid "IM Status"
+msgstr "Estat IM"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_exception_icon
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__activity_exception_icon
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_exception_icon
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_exception_icon
+msgid "Icon"
+msgstr "Icona"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_event__activity_exception_icon
+#: model:ir.model.fields,help:medical_base.field_medical_patient__activity_exception_icon
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__activity_exception_icon
+#: model:ir.model.fields,help:medical_base.field_medical_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Icona que indica una activitat d'excepció."
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_event__message_needaction
+#: model:ir.model.fields,help:medical_base.field_medical_patient__message_needaction
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__message_needaction
+#: model:ir.model.fields,help:medical_base.field_medical_request__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Si està marcat, hi ha nous missatges que requereixen la vostra atenció."
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_event__message_has_error
+#: model:ir.model.fields,help:medical_base.field_medical_patient__message_has_error
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__message_has_error
+#: model:ir.model.fields,help:medical_base.field_medical_request__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Si està marcat, alguns missatges tenen un error d'entrega."
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__is_blacklisted
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__is_blacklisted
+msgid ""
+"If the email address is on the blacklist, the contact won't receive mass "
+"mailing anymore, from any list"
+msgstr "Si l'adreça de correu electrònic és a la llista negra, el contacte ja no rebrà correus massius de cap llista"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__image_1920
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__image_1920
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_kanban
+msgid "Image"
+msgstr "Imatge"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__image_1024
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__image_1024
+msgid "Image 1024"
+msgstr "Imatge 1024"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__image_128
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__image_128
+msgid "Image 128"
+msgstr "Imatge 128"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__image_256
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__image_256
+msgid "Image 256"
+msgstr "Imatge 256"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__image_512
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__image_512
+msgid "Image 512"
+msgstr "Imatge 512"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__industry_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__industry_id
+msgid "Industry"
+msgstr "Indústria"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_event_form
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_request_form
+msgid "Inheritance"
+msgstr "Herència"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__intent
+msgid "Intent"
+msgstr "Intenció"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__res_partner__practitioner_type__internal
+msgid "Internal Entity"
+msgstr "Entitat interna"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_abstract__internal_identifier
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__internal_identifier
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__internal_identifier
+#: model:ir.model.fields,field_description:medical_base.field_medical_report__internal_identifier
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__internal_identifier
+msgid "Internal Identifier"
+msgstr "Identificador intern"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_abstract__internal_identifier
+#: model:ir.model.fields,help:medical_base.field_medical_event__internal_identifier
+#: model:ir.model.fields,help:medical_base.field_medical_patient__internal_identifier
+#: model:ir.model.fields,help:medical_base.field_medical_request__internal_identifier
+msgid "Internal identifier used to identify this record"
+msgstr "Identificador intern utilitzat per identificar aquest registre"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Internal notes..."
+msgstr "Notes internes..."
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__is_deceased
+msgid "Is Deceased"
+msgstr "Difunt"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__message_is_follower
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__message_is_follower
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_is_follower
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__message_is_follower
+msgid "Is Follower"
+msgstr "És seguidor"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__is_medical
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__is_medical
+#: model:ir.model.fields,field_description:medical_base.field_res_partner__is_medical
+#: model:ir.model.fields,field_description:medical_base.field_res_users__is_medical
+msgid "Is Medical"
+msgstr "És sanitari"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__is_practitioner
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__is_practitioner
+#: model:ir.model.fields,field_description:medical_base.field_res_partner__is_practitioner
+#: model:ir.model.fields,field_description:medical_base.field_res_users__is_practitioner
+msgid "Is Practitioner"
+msgstr "És professional sanitari"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__is_public
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__is_public
+msgid "Is Public"
+msgstr "És públic"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__is_company
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__is_company
+msgid "Is a Company"
+msgstr "És una empresa"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__function
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__function
+msgid "Job Position"
+msgstr "Lloc de treball"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__lang
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__lang
+msgid "Language"
+msgstr "Idioma"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient____last_update
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner____last_update
+#: model:ir.model.fields,field_description:medical_base.field_medical_role____last_update
+#: model:ir.model.fields,field_description:medical_base.field_patient_partner_search____last_update
+msgid "Last Modified on"
+msgstr "Última modificació el"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__write_uid
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__write_uid
+#: model:ir.model.fields,field_description:medical_base.field_medical_role__write_uid
+#: model:ir.model.fields,field_description:medical_base.field_patient_partner_search__write_uid
+msgid "Last Updated by"
+msgstr "Última actualització per"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__write_date
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__write_date
+#: model:ir.model.fields,field_description:medical_base.field_medical_role__write_date
+#: model:ir.model.fields,field_description:medical_base.field_patient_partner_search__write_date
+msgid "Last Updated on"
+msgstr "Última actualització el"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_request__priority__low
+msgid "Low"
+msgstr "Baixa"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__message_main_attachment_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__message_main_attachment_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_main_attachment_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Adjunt principal"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_patient__gender__male
+msgid "Male"
+msgstr "Masculí"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__marital_status
+msgid "Marital Status"
+msgstr "Estat civil"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_patient__marital_status__m
+msgid "Married"
+msgstr "Casat"
+
+#. module: medical_base
+#: model:ir.module.category,name:medical_base.ir_module_category_medical
+#: model:ir.ui.menu,name:medical_base.medical_root
+#: model_terms:ir.ui.view,arch_db:medical_base.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:medical_base.res_partner_view_form
+msgid "Medical"
+msgstr "Sanitat"
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_assistance_user
+msgid "Medical Assitance User"
+msgstr "Usuari d'Assistència Mèdica"
+
+#. module: medical_base
+#: model:ir.model,name:medical_base.model_medical_patient
+msgid "Medical Patient"
+msgstr "Pacient mèdic"
+
+#. module: medical_base
+#: model:ir.model,name:medical_base.model_medical_patient_partner
+msgid "Medical Patient Partner"
+msgstr "Contacte de pacient mèdic"
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_user
+msgid "Medical User"
+msgstr "Usuari"
+
+#. module: medical_base
+#: model:ir.model,name:medical_base.model_medical_event
+msgid "Medical event"
+msgstr "Esdeveniment"
+
+#. module: medical_base
+#: model:ir.model,name:medical_base.model_medical_request
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__is_medical_request
+msgid "Medical request"
+msgstr "Petició"
+
+#. module: medical_base
+#: model:ir.ui.menu,name:medical_base.medical_root_medications
+msgid "Medications"
+msgstr "Medicaments"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__message_has_error
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__message_has_error
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_has_error
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__message_has_error
+msgid "Message Delivery error"
+msgstr "Error d'entrega del missatge"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__message_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__message_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__message_ids
+msgid "Messages"
+msgstr "Missatges"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__mobile
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__mobile
+msgid "Mobile"
+msgstr "Mòbil"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Mobile:"
+msgstr "Mòbil:"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__my_activity_date_deadline
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__my_activity_date_deadline
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__my_activity_date_deadline
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Venciment de l'activitat"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__name
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__name
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__name
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__name
+#: model:ir.model.fields,field_description:medical_base.field_medical_role__name
+#: model:ir.model.fields,help:medical_base.field_medical_event__name
+#: model:ir.model.fields,help:medical_base.field_medical_request__name
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Name"
+msgstr "Nom"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_date_deadline
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__activity_date_deadline
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_date_deadline
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Data límit de la següent activitat"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_summary
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__activity_summary
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_summary
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_summary
+msgid "Next Activity Summary"
+msgstr "Resum de la següent activitat"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_type_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__activity_type_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_type_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_type_id
+msgid "Next Activity Type"
+msgstr "Tipus de la següent activitat"
+
+#. module: medical_base
+#. odoo-python
+#: code:addons/medical_base/models/medical_request.py:0
+#, python-format
+msgid "No model provided."
+msgstr "No s'ha indicat cap model."
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_request__priority__normal
+msgid "Normal"
+msgstr "Normal"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__email_normalized
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__email_normalized
+msgid "Normalized Email"
+msgstr "Correu electrònic normalitzat"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__comment
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__comment
+msgid "Notes"
+msgstr "Notes"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__message_needaction_counter
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__message_needaction_counter
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_needaction_counter
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Nombre d'accions"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__message_has_error_counter
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__message_has_error_counter
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__message_has_error_counter
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__message_has_error_counter
+msgid "Number of errors"
+msgstr "Nombre d'errors"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_event__message_needaction_counter
+#: model:ir.model.fields,help:medical_base.field_medical_patient__message_needaction_counter
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__message_needaction_counter
+#: model:ir.model.fields,help:medical_base.field_medical_request__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Nombre de missatges que requereixen una acció"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_event__message_has_error_counter
+#: model:ir.model.fields,help:medical_base.field_medical_patient__message_has_error_counter
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__message_has_error_counter
+#: model:ir.model.fields,help:medical_base.field_medical_request__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Nombre de missatges amb error d'entrega"
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_nurse
+msgid "Nurse"
+msgstr "Infermeria"
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_auxiliary
+msgid "Nurse Auxiliar"
+msgstr "Auxiliar d'infermeria"
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_nurse_manager
+msgid "Nurse Supervisor"
+msgstr "Supervisor d'infermeria"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__observations
+msgid "Observations"
+msgstr "Observacions"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__occurrence_date
+msgid "Occurrence date"
+msgstr "Data d'ocurrència"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_event__occurrence_date
+msgid "Occurrence of the order."
+msgstr "Ocurrència de la sol·licitud."
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_request__intent__option
+msgid "Option"
+msgstr "Opció"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_request__intent__order
+msgid "Order"
+msgstr "Sol·licitud"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__order_date
+msgid "Order date"
+msgstr "Data de la sol·licitud"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__order_by_id
+msgid "Ordered by"
+msgstr "Sol·licitat per"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_patient__gender__other
+msgid "Other"
+msgstr "Altre"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__parent_name
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__parent_name
+msgid "Parent name"
+msgstr "Nom pare"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__partner_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__partner_id
+#: model:ir.model.fields,field_description:medical_base.field_patient_partner_search__partner_id
+msgid "Partner"
+msgstr "Contacte"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__partner_type
+#: model:ir.model.fields,field_description:medical_base.field_patient_partner_search__partner_type
+msgid "Partner Type"
+msgstr "Tipus de contacte"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__same_company_registry_partner_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__same_company_registry_partner_id
+msgid "Partner with same Company Registry"
+msgstr "Contacte amb el mateix Registre d'Empresa"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__same_vat_partner_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__same_vat_partner_id
+msgid "Partner with same Tax ID"
+msgstr "Contacte amb el mateix NIF"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__patient_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__patient_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__patient_id
+#: model:ir.model.fields,field_description:medical_base.field_patient_partner_search__patient_id
+msgid "Patient"
+msgstr "Pacient"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__patient_age
+msgid "Patient Age"
+msgstr "Edat del pacient"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_event__patient_id
+#: model:ir.model.fields,help:medical_base.field_medical_request__patient_id
+msgid "Patient Name"
+msgstr "Nom del pacient"
+
+#. module: medical_base
+#: model:ir.actions.act_window,name:medical_base.patient_partner_search_act_window
+#: model_terms:ir.ui.view,arch_db:medical_base.patient_partner_search_form_view
+msgid "Patient Partner Search"
+msgstr "Cerca de contacte de pacient"
+
+#. module: medical_base
+#. odoo-python
+#: code:addons/medical_base/models/medical_request.py:0
+#: code:addons/medical_base/models/medical_request.py:0
+#, python-format
+msgid "Patient must be consistent"
+msgstr "El pacient ha de ser consistent"
+
+#. module: medical_base
+#: model:ir.model,name:medical_base.model_patient_partner_search
+msgid "Patient search"
+msgstr "Cerca de pacient"
+
+#. module: medical_base
+#: model:ir.actions.act_window,name:medical_base.medical_patient_window_action
+#: model:ir.ui.menu,name:medical_base.medical_patient
+msgid "Patients"
+msgstr "Pacients"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__performer_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__performer_id
+msgid "Performer"
+msgstr "Realitzador"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_request__order_by_id
+msgid "Person who has initiated the order."
+msgstr "Persona que ha iniciat la sol·licitud."
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_pharmacy
+msgid "Pharmacy"
+msgstr "Farmàcia"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__phone
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__phone
+msgid "Phone"
+msgstr "Telèfon"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Phone:"
+msgstr "Telèfon:"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_request__intent__plan
+msgid "Plan"
+msgstr "Pla"
+
+#. module: medical_base
+#: model:ir.model,name:medical_base.model_medical_role
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__practitioner_role_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__practitioner_role_ids
+#: model:ir.model.fields,field_description:medical_base.field_res_partner__practitioner_role_ids
+#: model:ir.model.fields,field_description:medical_base.field_res_users__practitioner_role_ids
+msgid "Practitioner Roles"
+msgstr "Rols de professionals"
+
+#. module: medical_base
+#: model:ir.actions.act_window,name:medical_base.medical_practitioner_action
+#: model:ir.ui.menu,name:medical_base.medical_conf_practitioner_menu
+msgid "Practitioners"
+msgstr "Professionals"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__property_product_pricelist
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__property_product_pricelist
+msgid "Pricelist"
+msgstr "Tarifa"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__priority
+msgid "Priority"
+msgstr "Prioritat"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_request__intent__proposal
+msgid "Proposal"
+msgstr "Proposta"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_event_form
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_request_form
+msgid "Reactivate"
+msgstr "Reactiva"
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_reception
+msgid "Reception"
+msgstr "Recepció"
+
+#. module: medical_base
+#. odoo-python
+#: code:addons/medical_base/models/medical_request.py:0
+#, python-format
+msgid "Recursion loop found"
+msgstr "S'ha trobat un bucle de recursió"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__ref
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__ref
+msgid "Reference"
+msgstr "Referència"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__parent_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__parent_id
+msgid "Related Company"
+msgstr "Empresa relacionada"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__partner_ids
+msgid "Related Partners"
+msgstr "Contactes relacionats"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__patient_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__patient_ids
+#: model:ir.model.fields,field_description:medical_base.field_res_partner__patient_ids
+#: model:ir.model.fields,field_description:medical_base.field_res_users__patient_ids
+msgid "Related Patients"
+msgstr "Pacients relacionats"
+
+#. module: medical_base
+#: model:ir.ui.menu,name:medical_base.medical_clinical_request
+msgid "Requests"
+msgstr "Sol·licituds"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_patient_partner__partner_type__r
+msgid "Responsible"
+msgstr "Responsable"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__activity_user_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__activity_user_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__activity_user_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__activity_user_id
+msgid "Responsible User"
+msgstr "Usuari responsable"
+
+#. module: medical_base
+#: model:ir.actions.act_window,name:medical_base.medical_role_action
+#: model:ir.ui.menu,name:medical_base.medical_role_menu
+msgid "Roles"
+msgstr "Rols"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__user_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__user_id
+msgid "Salesperson"
+msgstr "Comercial"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__self
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__self
+msgid "Self"
+msgstr "Si mateix"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_patient__marital_status__l
+msgid "Separated"
+msgstr "Separat"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__service_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__service_id
+msgid "Service"
+msgstr "Servei"
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_doctor_manager
+msgid "Service Area Manager"
+msgstr "Gestor d'Àrea de Servei"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_request_form
+msgid "Set error"
+msgstr "Marca com a error"
+
+#. module: medical_base
+#: model:ir.actions.act_window,name:medical_base.action_medical_config
+#: model:ir.ui.menu,name:medical_base.medical_root_settings
+#: model:ir.ui.menu,name:medical_base.menu_medical_config
+msgid "Settings"
+msgstr "Configuració"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__partner_share
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__partner_share
+msgid "Share Partner"
+msgstr "Comparteix contacte"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__signup_expiration
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__signup_expiration
+msgid "Signup Expiration"
+msgstr "Caducitat del registre"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__signup_token
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__signup_token
+msgid "Signup Token"
+msgstr "Token de registre"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__signup_type
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__signup_type
+msgid "Signup Token Type"
+msgstr "Tipus de token de registre"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__signup_valid
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__signup_valid
+msgid "Signup Token is Valid"
+msgstr "El token de registre és vàlid"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__signup_url
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__signup_url
+msgid "Signup URL"
+msgstr "URL de registre"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_patient__marital_status__s
+msgid "Single"
+msgstr "Solter"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_request__order_date
+msgid "Start of the order."
+msgstr "Inici de la sol·licitud."
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_event__state
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__state_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__state_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_request__state
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "State"
+msgstr "Estat"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_event__activity_state
+#: model:ir.model.fields,help:medical_base.field_medical_patient__activity_state
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__activity_state
+#: model:ir.model.fields,help:medical_base.field_medical_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr "Estat basat en activitats\nEndarrerida: La data límit ja ha passat\nAvui: La data de l'activitat és avui\nPlanificada: Activitats futures."
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__street
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__street
+msgid "Street"
+msgstr "Carrer"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Street 2..."
+msgstr "Carrer 2..."
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Street..."
+msgstr "Carrer..."
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__street2
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__street2
+msgid "Street2"
+msgstr "2a adreça"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_event_form
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_request_form
+msgid "Suspend"
+msgstr "Suspèn"
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_admin
+msgid "System Administrator"
+msgstr "Administrador del sistema"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__category_id
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__category_id
+msgid "Tags"
+msgstr "Etiquetes"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Tags..."
+msgstr "Etiquetes..."
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__vat
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__vat
+msgid "Tax ID"
+msgstr "NIF"
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_technician
+msgid "Technician"
+msgstr "Tècnic"
+
+#. module: medical_base
+#: model:res.groups,name:medical_base.group_medical_technician_manager
+msgid "Technician Manager"
+msgstr "Gestor de tècnics"
+
+#. module: medical_base
+#: model:ir.ui.menu,name:medical_base.medical_root_terminologies
+msgid "Terminologies"
+msgstr "Terminologies"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__country_code
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__country_code
+msgid ""
+"The ISO country code in two chars. \n"
+"You can use this field for quick search."
+msgstr "EL codi ISO del país de dos caràcters.\nPodeu utilitzar aquest camp per la cerca ràpida."
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__vat
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__vat
+msgid ""
+"The Tax Identification Number. Values here will be validated based on the "
+"country format. You can use '/' to indicate that the partner is not subject "
+"to tax."
+msgstr "El Número d'Identificació Fiscal. Els valors aquí seran validats en funció del format del país. També podeu utilitzar '/' per indicar que el contacte no està subjecte a impostos."
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__user_id
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__user_id
+msgid "The internal user in charge of this contact."
+msgstr "L'usuari intern a càrrec d'aquest contacte."
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__company_registry
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__company_registry
+msgid ""
+"The registry number of the company. Use it if it is different from the Tax "
+"ID. It must be unique across all partners of a same country"
+msgstr "El número de registre de l'empresa. Utilitzeu-lo si és diferent del NIF fiscal. Ha de ser únic entre tots els contactes d'un mateix país"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__email_normalized
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__email_normalized
+msgid ""
+"This field is used to search on email address as the primary email field can"
+" contain more than strictly an email address."
+msgstr "Aquest camp s'utilitza per cercar per adreça de correu electrònic, ja que el camp de correu principal pot contenir més que una simple adreça de correu."
+
+#. module: medical_base
+#: model:ir.model.constraint,message:medical_base.constraint_medical_patient_partner_partner_uniq
+msgid "This partner is already added!"
+msgstr "Aquest contacte ja s'ha afegit!"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__property_product_pricelist
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__property_product_pricelist
+msgid ""
+"This pricelist will be used, instead of the default one, for sales to the "
+"current partner"
+msgstr "Aquesta tarifa s'utilitzarà, en lloc de la predeterminada, per a les vendes al contacte actual"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__tz
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__tz
+msgid "Timezone"
+msgstr "Zona horària"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__tz_offset
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__tz_offset
+msgid "Timezone offset"
+msgstr "Diferència de zona horària"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__title
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__title
+msgid "Title"
+msgstr "Títol"
+
+#. module: medical_base
+#. odoo-python
+#: code:addons/medical_base/models/medical_request.py:0
+#, python-format
+msgid "Too many recursion"
+msgstr "Massa recursió"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__translated_display_name
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__translated_display_name
+msgid "Translated Display Name"
+msgstr "Nom a mostrar traduït"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_event__activity_exception_decoration
+#: model:ir.model.fields,help:medical_base.field_medical_patient__activity_exception_decoration
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__activity_exception_decoration
+#: model:ir.model.fields,help:medical_base.field_medical_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Tipus de l'activitat d'excepció en el registre."
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "Unlink Partner"
+msgstr "Desvincula el contacte"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__barcode
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__barcode
+msgid "Use a barcode to identify this contact."
+msgstr "Usa el codi de barres per identificar aquest contacte."
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__user_ids
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__user_ids
+msgid "Users"
+msgstr "Usuaris"
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__website
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__website
+msgid "Website Link"
+msgstr "Enllaç al lloc web"
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_patient__tz
+#: model:ir.model.fields,help:medical_base.field_medical_patient_partner__tz
+msgid ""
+"When printing documents and exporting/importing data, time values are computed according to this timezone.\n"
+"If the timezone is not set, UTC (Coordinated Universal Time) is used.\n"
+"Anywhere else, time values are computed according to the time offset of your web client."
+msgstr "Quan imprimiu documents i en exportar/importar dades, els valors horaris es calculen segons aquesta zona horària.\nSi la zona horària no està establerta, s'utilitza UTC (Temps Universal Coordinat).\nA qualsevol altre lloc, els valors horaris es calculen segons el desfasament horari del vostre client web."
+
+#. module: medical_base
+#: model:ir.model.fields,help:medical_base.field_medical_event__performer_id
+#: model:ir.model.fields,help:medical_base.field_medical_request__performer_id
+msgid "Who is to perform the procedure"
+msgstr "Qui ha de realitzar el procediment"
+
+#. module: medical_base
+#: model:ir.model.fields.selection,name:medical_base.selection__medical_patient__marital_status__w
+msgid "Widowed"
+msgstr "Vidu/vídua"
+
+#. module: medical_base
+#: model:ir.ui.menu,name:medical_base.medical_root_workflow
+msgid "Workflow"
+msgstr "Flux de treball"
+
+#. module: medical_base
+#. odoo-python
+#: code:addons/medical_base/models/res_partner.py:0
+#: code:addons/medical_base/models/res_partner.py:0
+#, python-format
+msgid ""
+"You are not allowed to %(mode)s medical Contacts (res.partner) records."
+msgstr "No teniu permís per %(mode)s registres mèdics de Contactes (res.partner)."
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "ZIP"
+msgstr "C.P."
+
+#. module: medical_base
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient__zip
+#: model:ir.model.fields,field_description:medical_base.field_medical_patient_partner__zip
+msgid "Zip"
+msgstr "Codi Postal"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_kanban
+msgid "company_image"
+msgstr "imatge de l'empresa"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_kanban
+msgid "default_image"
+msgstr "imatge per defecte"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "e.g. BE0477472701"
+msgstr "ex. ES0477472701"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "e.g. Mr."
+msgstr "p. ex. Sr."
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "e.g. Sales Director"
+msgstr "p. ex. Director de Vendes"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_patient_form
+msgid "e.g. www.odoo.com"
+msgstr "p. ex. www.odoo.com"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_report_view_search
+msgid "Not Cancelled"
+msgstr "No cancel·lat"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_report_view_search
+msgid "Cancelled"
+msgstr "Cancel·lat"
