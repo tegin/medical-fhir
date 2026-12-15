@@ -9,14 +9,12 @@ class DicomApp extends Component {
         this.action = useService("action");
     }
     async onClick(appId) {
-        console.log("click", appId);
         const action = await this.orm.call(
             this.props.record.resModel,
             "do_app_action",
             [this.props.record.resId, appId],
             {context: this.props.record.context}
         );
-        console.log(action);
         this.action.doAction(action);
     }
 }

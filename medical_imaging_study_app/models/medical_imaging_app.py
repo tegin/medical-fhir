@@ -18,6 +18,7 @@ class MedicalImagingApp(models.Model):
     app_type = fields.Selection(
         [("url", "URL")],
     )
+    active = fields.Boolean(default=True)
 
     def _do_app_action_url(self, study):
         self.ensure_one()
