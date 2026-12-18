@@ -100,6 +100,7 @@
                                 >
                                     <field
                                         name="medical_product_template_id"
+                                        string="Product"
                                         options="{'no_create': True, 'no_open': True}"
                                         attrs="{'required':[('name', '=', False)]}"
                                     />
@@ -154,7 +155,7 @@
                                         name="administration_route_domain"
                                         invisible="1"
                                     />
-                                    <field name="observations" />
+                                    <field name="observations" invisible="1" />
                                     <field
                                         name="medical_product_id"
                                         attrs="{'column_invisible': [('parent.category', '!=', 'discharge')]}"
@@ -186,7 +187,7 @@
                                         string="View Administrations"
                                         attrs="{'invisible': [('state', '==', 'draft')], 'column_invisible': [('parent.category', '==', 'discharge')]}"
                                     />
-                                    <field name="state" readonly="1" />
+                                    <field name="state" readonly="1" invisible="1" />
                                 </tree>
                             </field>
                         </page>
