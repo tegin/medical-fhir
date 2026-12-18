@@ -406,3 +406,16 @@ class TestMedicalProductRequest(TransactionCase):
             self.internal_request.rate_quantity = 0
         with self.assertRaises(ValidationError):
             self.internal_request.duration = 0
+
+    def test_action_open_details(self):
+        action = self.internal_request.action_open_details()
+        self.assertEqual(action["res_model"], "medical.product.request")
+        self.assertEqual(action["res_id"], self.internal_request.id)
+        self.assertEqual(action["target"], "new")
+        self.assertEqual(
+            action["views"][0][0],
+            self.env.ref(
+                "medical_product_request."
+                "medical_product_request_details_pop_up_form_view"
+            ).id,
+        )
