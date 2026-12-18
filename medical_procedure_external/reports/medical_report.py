@@ -25,5 +25,6 @@ class MedicalReport(models.Model):
             "date": "issued_date",
             "description": "name",
             "user_id": "issued_user_id",
+            "has_download_report": "fhir_state != 'cancelled'",
             "report_icon": "'fa-pencil o_medical_medical_procedure_external_request'",
         }

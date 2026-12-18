@@ -100,6 +100,12 @@ class MedicalProcedureExternalRequest(models.Model):
     def _is_cancellable(self):
         return self.fhir_state in ("draft", "final")
 
+    def download_report(self):
+        self.ensure_one()
+        return self.env.ref(
+            "medical_procedure_external.medical_procedure_external"
+        ).report_action(self)
+
     def open_document(self):
         self.ensure_one()
         url = (

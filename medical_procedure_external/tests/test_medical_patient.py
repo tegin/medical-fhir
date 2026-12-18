@@ -55,3 +55,22 @@ class TestMedicalPatient(TransactionCase):
             self.report.get_formview_action(),
         )
         self.assertEqual(medical_report.open_document(), self.report.open_document())
+
+    def test_medical_report_download(self):
+        medical_report = self.env["medical.report"].search(
+            [
+                ("model", "=", "medical.procedure.external.request"),
+                ("res_id", "=", self.report.id),
+            ]
+        )
+        self.assertTrue(medical_report.has_download_report)
+        self.assertEqual(
+            medical_report.action_download_report(),
+            self.env.ref(
+                "medical_procedure_external.medical_procedure_external"
+            ).report_action(self.report),
+        )
+        self.report.cancel_action()
+        self.env.flush_all()
+        self.env["medical.report"].invalidate_model()
+        self.assertFalse(medical_report.has_download_report)
