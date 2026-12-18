@@ -50,9 +50,14 @@
         <field name="arch" type="xml">
             <search>
                 <filter
-                    name="filter_not_cancelled"
-                    string="Not Cancelled"
-                    domain="[('is_cancelled', '=', False)]"
+                    name="filter_draft"
+                    string="Draft"
+                    domain="[('is_draft', '=', True), ('is_cancelled', '=', False)]"
+                />
+                <filter
+                    name="filter_validated"
+                    string="Validated"
+                    domain="[('is_draft', '=', False), ('is_cancelled', '=', False)]"
                 />
                 <filter
                     name="filter_cancelled"

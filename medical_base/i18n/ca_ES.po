@@ -1700,8 +1700,13 @@ msgstr "p. ex. www.odoo.com"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_report_view_search
-msgid "Not Cancelled"
-msgstr "No cancel·lat"
+msgid "Validated"
+msgstr "Validat"
+
+#. module: medical_base
+#: model_terms:ir.ui.view,arch_db:medical_base.medical_report_view_search
+msgid "Not Validated"
+msgstr "No validat"
 
 #. module: medical_base
 #: model_terms:ir.ui.view,arch_db:medical_base.medical_report_view_search
