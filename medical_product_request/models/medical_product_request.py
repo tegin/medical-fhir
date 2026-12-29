@@ -271,6 +271,14 @@ class MedicalProductRequest(models.Model):
             "context": ctx,
         }
 
+    def action_open_details(self):
+        self.ensure_one()
+        action = self.env["ir.actions.act_window"]._for_xml_id(
+            "medical_product_request.medical_product_request_details_act_window"
+        )
+        action["res_id"] = self.id
+        return action
+
     def _draft2active_change_state(self):
         return {
             "state": "active",

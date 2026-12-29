@@ -258,6 +258,61 @@
             </tree>
         </field>
     </record>
+    <record model="ir.ui.view" id="medical_product_request_details_pop_up_form_view">
+        <field
+            name="name"
+        >medical.product.request.details.form (in medical_product_request)</field>
+        <field name="model">medical.product.request</field>
+        <field name="priority">100</field>
+        <field name="arch" type="xml">
+            <form string="Details">
+                <sheet>
+                    <h2>
+                        <field
+                            name="medical_product_template_id"
+                            readonly="1"
+                            nolabel="1"
+                            options='{"no_open": True}'
+                            attrs="{'invisible': [('medical_product_template_id', '=', False)]}"
+                        />
+                        <field
+                            name="name"
+                            readonly="1"
+                            nolabel="1"
+                            attrs="{'invisible': [('medical_product_template_id', '!=', False)]}"
+                        />
+                    </h2>
+                    <group name="details">
+                        <field
+                            name="observations"
+                            attrs="{'readonly': [('state', '!=', 'draft')]}"
+                        />
+                    </group>
+                    <field name="state" invisible="1" />
+                    <field name="category" invisible="1" />
+                </sheet>
+                <footer>
+                    <button
+                        string="Save"
+                        special="save"
+                        class="btn-primary"
+                        attrs="{'invisible': [('state', '!=', 'draft')]}"
+                    />
+                    <button string="Close" special="cancel" class="btn-secondary" />
+                </footer>
+            </form>
+        </field>
+    </record>
+    <record
+        model="ir.actions.act_window"
+        id="medical_product_request_details_act_window"
+    >
+        <field name="name">Details</field>
+        <field name="res_model">medical.product.request</field>
+        <field name="view_mode">form</field>
+        <field name="view_id" ref="medical_product_request_details_pop_up_form_view" />
+        <field name="target">new</field>
+    </record>
     <record model="ir.actions.act_window" id="medical_product_request_act_window">
         <field name="name">Medical Product Request</field>
         <field name="res_model">medical.product.request</field>

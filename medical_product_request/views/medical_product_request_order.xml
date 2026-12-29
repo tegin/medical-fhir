@@ -100,6 +100,7 @@
                                 >
                                     <field
                                         name="medical_product_template_id"
+                                        string="Product"
                                         options="{'no_create': True, 'no_open': True}"
                                         attrs="{'required':[('name', '=', False)]}"
                                     />
@@ -131,15 +132,11 @@
                                     />
                                     <field name="category" invisible="1" />
                                     <field name="product_type" invisible="1" />
-                                    <field
-                                        name="duration"
-                                        string="Duration"
-                                        attrs="{'invisible': [('product_type', '!=', 'medication')]}"
-                                    />
+                                    <field name="duration" string="Duration" />
                                     <field
                                         name="duration_uom_id"
                                         string="Uom"
-                                        attrs="{'invisible': [('product_type', '!=', 'medication')], 'required': [('product_type', '==', 'medication')]}"
+                                        attrs="{'required': [('product_type', '==', 'medication')]}"
                                         domain="[('category_id', '=', %(uom.uom_categ_wtime)s)]"
                                         options="{'no_create': True, 'no_open': True}"
                                     />
@@ -154,7 +151,14 @@
                                         name="administration_route_domain"
                                         invisible="1"
                                     />
-                                    <field name="observations" />
+                                    <field name="observations" invisible="1" />
+                                    <button
+                                        name="action_open_details"
+                                        class="btn btn-link text-left"
+                                        type="object"
+                                        icon="fa-file-text-o"
+                                        string="Details"
+                                    />
                                     <field
                                         name="medical_product_id"
                                         attrs="{'column_invisible': [('parent.category', '!=', 'discharge')]}"
@@ -186,7 +190,7 @@
                                         string="View Administrations"
                                         attrs="{'invisible': [('state', '==', 'draft')], 'column_invisible': [('parent.category', '==', 'discharge')]}"
                                     />
-                                    <field name="state" readonly="1" />
+                                    <field name="state" readonly="1" invisible="1" />
                                 </tree>
                             </field>
                         </page>

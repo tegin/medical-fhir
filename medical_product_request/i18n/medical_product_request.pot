@@ -950,6 +950,7 @@ msgstr ""
 #: model:ir.model.fields,field_description:medical_product_request.field_medical_product_product__product_ids
 #: model:ir.model.fields,field_description:medical_product_request.field_medical_product_template__product_ids
 #: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
 #: model_terms:ir.ui.view,arch_db:medical_product_request.report_medical_product_request_document
 msgid "Product"
 msgstr ""
@@ -1213,4 +1214,21 @@ msgstr ""
 #. module: medical_product_request
 #: model:uom.uom,name:medical_product_request.ml_uom_uom
 msgid "ml"
+msgstr ""
+
+#. module: medical_product_request
+#: code:addons/medical_product_request/models/medical_product_request.py:0
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_details_pop_up_form_view
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_order_form_view
+msgid "Details"
+msgstr ""
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_details_pop_up_form_view
+msgid "Save"
+msgstr ""
+
+#. module: medical_product_request
+#: model_terms:ir.ui.view,arch_db:medical_product_request.medical_product_request_details_pop_up_form_view
+msgid "Close"
 msgstr ""
